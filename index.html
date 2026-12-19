@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" style="--header-offset: 84.53125762939453px;"><head>
+<html lang="en" style="--header-offset: 46.6875px;"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FH6 Tuning &amp; Seasonal Hub</title>
@@ -1628,10 +1628,10 @@
     </div>
 
     <div class="nav-tabs">
-      <button class="nav-tab" data-tab="tunings" onclick="switchTab('tunings')">
+      <button class="nav-tab active" data-tab="tunings" onclick="switchTab('tunings')">
         Tune Catalog <span class="tab-count" id="navTuningCount">168</span>
       </button>
-      <button class="nav-tab active" data-tab="seasonal" onclick="switchTab('seasonal')">
+      <button class="nav-tab" data-tab="seasonal" onclick="switchTab('seasonal')">
         Season Pick List <span class="tab-count" id="navSeasonalCount">464</span>
       </button>
       <button class="nav-tab" data-tab="coverage" onclick="switchTab('coverage')">
@@ -1685,7 +1685,7 @@
   </div>
 
   <!-- TAB 1: MASTER TUNE CATALOG -->
-  <div id="tab-tunings" class="hidden">
+  <div id="tab-tunings" class="">
     <div class="filter-panel">
       <div class="search-row">
         <div class="search-input-wrap">
@@ -2073,7 +2073,7 @@
           <option value="YES">In Season Picks</option>
           <option value="NO">Not in Season Picks</option>
         </select>
-        <button type="button" class="btn btn-import-clear" id="clearImportTagsBtn" onclick="clearAllImportTags()" title="Remove the 'Import' tag from all tunes after reviewing">Clear Import Tags (168)</button>
+        <button type="button" class="btn btn-import-clear hidden" id="clearImportTagsBtn" onclick="clearAllImportTags()" title="Remove the 'Import' tag from all tunes after reviewing">Clear Import Tags (0)</button>
         <button type="button" class="btn" id="resetFiltersBtn" onclick="resetFilters()">Reset</button>
         <button type="button" class="btn btn-primary" onclick="openTuningModal()">+ Add Tune</button>
       </div>
@@ -2136,7 +2136,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-7', event)" title="Tune Actions">•••</button>
@@ -2175,7 +2175,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-8', event)" title="Tune Actions">•••</button>
@@ -2214,7 +2214,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-9', event)" title="Tune Actions">•••</button>
@@ -2253,7 +2253,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-10', event)" title="Tune Actions">•••</button>
@@ -2292,7 +2292,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-12', event)" title="Tune Actions">•••</button>
@@ -2331,7 +2331,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-11', event)" title="Tune Actions">•••</button>
@@ -2370,7 +2370,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-13', event)" title="Tune Actions">•••</button>
@@ -2409,7 +2409,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-4', event)" title="Tune Actions">•••</button>
@@ -2448,7 +2448,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-14', event)" title="Tune Actions">•••</button>
@@ -2487,7 +2487,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-15', event)" title="Tune Actions">•••</button>
@@ -2526,7 +2526,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-16', event)" title="Tune Actions">•••</button>
@@ -2565,7 +2565,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-17', event)" title="Tune Actions">•••</button>
@@ -2604,7 +2604,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-19', event)" title="Tune Actions">•••</button>
@@ -2643,7 +2643,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-18', event)" title="Tune Actions">•••</button>
@@ -2682,7 +2682,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">offmeta</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">offmeta</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-20', event)" title="Tune Actions">•••</button>
@@ -2721,7 +2721,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-21', event)" title="Tune Actions">•••</button>
@@ -2760,7 +2760,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-22', event)" title="Tune Actions">•••</button>
@@ -2799,7 +2799,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-23', event)" title="Tune Actions">•••</button>
@@ -2838,7 +2838,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-24', event)" title="Tune Actions">•••</button>
@@ -2877,7 +2877,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-25', event)" title="Tune Actions">•••</button>
@@ -2916,7 +2916,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-26', event)" title="Tune Actions">•••</button>
@@ -2955,7 +2955,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-27', event)" title="Tune Actions">•••</button>
@@ -2994,7 +2994,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-30', event)" title="Tune Actions">•••</button>
@@ -3033,7 +3033,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-28', event)" title="Tune Actions">•••</button>
@@ -3072,7 +3072,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-29', event)" title="Tune Actions">•••</button>
@@ -3111,7 +3111,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-31', event)" title="Tune Actions">•••</button>
@@ -3150,7 +3150,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">Kenpai TDG</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">Kenpai TDG</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-34', event)" title="Tune Actions">•••</button>
@@ -3189,7 +3189,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-32', event)" title="Tune Actions">•••</button>
@@ -3228,7 +3228,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-33', event)" title="Tune Actions">•••</button>
@@ -3267,7 +3267,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-38', event)" title="Tune Actions">•••</button>
@@ -3306,7 +3306,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-35', event)" title="Tune Actions">•••</button>
@@ -3345,7 +3345,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-36', event)" title="Tune Actions">•••</button>
@@ -3384,7 +3384,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-37', event)" title="Tune Actions">•••</button>
@@ -3423,7 +3423,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476681-43', event)" title="Tune Actions">•••</button>
@@ -3462,7 +3462,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476681-44', event)" title="Tune Actions">•••</button>
@@ -3501,7 +3501,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476681-42', event)" title="Tune Actions">•••</button>
@@ -3540,7 +3540,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-39', event)" title="Tune Actions">•••</button>
@@ -3579,7 +3579,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476681-40', event)" title="Tune Actions">•••</button>
@@ -3618,7 +3618,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476681-41', event)" title="Tune Actions">•••</button>
@@ -3657,7 +3657,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476681-45', event)" title="Tune Actions">•••</button>
@@ -3696,7 +3696,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-54', event)" title="Tune Actions">•••</button>
@@ -3735,7 +3735,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-55', event)" title="Tune Actions">•••</button>
@@ -3774,7 +3774,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476681-47', event)" title="Tune Actions">•••</button>
@@ -3813,7 +3813,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-52', event)" title="Tune Actions">•••</button>
@@ -3852,7 +3852,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-50', event)" title="Tune Actions">•••</button>
@@ -3891,7 +3891,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-48', event)" title="Tune Actions">•••</button>
@@ -3930,7 +3930,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-49', event)" title="Tune Actions">•••</button>
@@ -3969,7 +3969,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-166', event)" title="Tune Actions">•••</button>
@@ -4008,7 +4008,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-167', event)" title="Tune Actions">•••</button>
@@ -4047,7 +4047,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-53', event)" title="Tune Actions">•••</button>
@@ -4086,7 +4086,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-51', event)" title="Tune Actions">•••</button>
@@ -4125,7 +4125,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476681-46', event)" title="Tune Actions">•••</button>
@@ -4164,7 +4164,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">(Test)</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">(Test)</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-56', event)" title="Tune Actions">•••</button>
@@ -4203,7 +4203,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-57', event)" title="Tune Actions">•••</button>
@@ -4242,7 +4242,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-58', event)" title="Tune Actions">•••</button>
@@ -4281,7 +4281,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-59', event)" title="Tune Actions">•••</button>
@@ -4320,7 +4320,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-60', event)" title="Tune Actions">•••</button>
@@ -4359,7 +4359,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-65', event)" title="Tune Actions">•••</button>
@@ -4398,7 +4398,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-66', event)" title="Tune Actions">•••</button>
@@ -4437,7 +4437,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-63', event)" title="Tune Actions">•••</button>
@@ -4476,7 +4476,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-62', event)" title="Tune Actions">•••</button>
@@ -4515,7 +4515,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-64', event)" title="Tune Actions">•••</button>
@@ -4554,7 +4554,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-67', event)" title="Tune Actions">•••</button>
@@ -4593,7 +4593,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-61', event)" title="Tune Actions">•••</button>
@@ -4632,7 +4632,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-68', event)" title="Tune Actions">•••</button>
@@ -4671,7 +4671,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-69', event)" title="Tune Actions">•••</button>
@@ -4710,7 +4710,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-70', event)" title="Tune Actions">•••</button>
@@ -4749,7 +4749,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-71', event)" title="Tune Actions">•••</button>
@@ -4788,7 +4788,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-72', event)" title="Tune Actions">•••</button>
@@ -4827,7 +4827,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-76', event)" title="Tune Actions">•••</button>
@@ -4866,7 +4866,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-89', event)" title="Tune Actions">•••</button>
@@ -4905,7 +4905,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-81', event)" title="Tune Actions">•••</button>
@@ -4944,7 +4944,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-73', event)" title="Tune Actions">•••</button>
@@ -4983,7 +4983,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">offmeta</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">offmeta</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-83', event)" title="Tune Actions">•••</button>
@@ -5022,7 +5022,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-84', event)" title="Tune Actions">•••</button>
@@ -5061,7 +5061,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-85', event)" title="Tune Actions">•••</button>
@@ -5100,7 +5100,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-86', event)" title="Tune Actions">•••</button>
@@ -5139,7 +5139,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-79', event)" title="Tune Actions">•••</button>
@@ -5178,7 +5178,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-80', event)" title="Tune Actions">•••</button>
@@ -5217,7 +5217,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-90', event)" title="Tune Actions">•••</button>
@@ -5256,7 +5256,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-91', event)" title="Tune Actions">•••</button>
@@ -5295,7 +5295,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-92', event)" title="Tune Actions">•••</button>
@@ -5334,7 +5334,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-87', event)" title="Tune Actions">•••</button>
@@ -5373,7 +5373,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-93', event)" title="Tune Actions">•••</button>
@@ -5412,7 +5412,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">strong</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">strong</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-74', event)" title="Tune Actions">•••</button>
@@ -5451,7 +5451,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-75', event)" title="Tune Actions">•••</button>
@@ -5490,7 +5490,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-88', event)" title="Tune Actions">•••</button>
@@ -5529,7 +5529,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-82', event)" title="Tune Actions">•••</button>
@@ -5568,7 +5568,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-77', event)" title="Tune Actions">•••</button>
@@ -5607,7 +5607,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476682-78', event)" title="Tune Actions">•••</button>
@@ -5646,7 +5646,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-94', event)" title="Tune Actions">•••</button>
@@ -5685,7 +5685,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-97', event)" title="Tune Actions">•••</button>
@@ -5724,7 +5724,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-95', event)" title="Tune Actions">•••</button>
@@ -5763,7 +5763,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-96', event)" title="Tune Actions">•••</button>
@@ -5802,7 +5802,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-98', event)" title="Tune Actions">•••</button>
@@ -5841,7 +5841,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-6', event)" title="Tune Actions">•••</button>
@@ -5880,7 +5880,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-99', event)" title="Tune Actions">•••</button>
@@ -5919,7 +5919,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-100', event)" title="Tune Actions">•••</button>
@@ -5958,7 +5958,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-101', event)" title="Tune Actions">•••</button>
@@ -5997,7 +5997,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-102', event)" title="Tune Actions">•••</button>
@@ -6036,7 +6036,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-105', event)" title="Tune Actions">•••</button>
@@ -6075,7 +6075,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-106', event)" title="Tune Actions">•••</button>
@@ -6114,7 +6114,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-107', event)" title="Tune Actions">•••</button>
@@ -6153,7 +6153,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-103', event)" title="Tune Actions">•••</button>
@@ -6192,7 +6192,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-104', event)" title="Tune Actions">•••</button>
@@ -6231,7 +6231,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-108', event)" title="Tune Actions">•••</button>
@@ -6270,7 +6270,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-111', event)" title="Tune Actions">•••</button>
@@ -6309,7 +6309,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-110', event)" title="Tune Actions">•••</button>
@@ -6348,7 +6348,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-112', event)" title="Tune Actions">•••</button>
@@ -6387,7 +6387,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-113', event)" title="Tune Actions">•••</button>
@@ -6426,7 +6426,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-109', event)" title="Tune Actions">•••</button>
@@ -6465,7 +6465,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-3', event)" title="Tune Actions">•••</button>
@@ -6504,7 +6504,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-114', event)" title="Tune Actions">•••</button>
@@ -6543,7 +6543,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-115', event)" title="Tune Actions">•••</button>
@@ -6582,7 +6582,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-116', event)" title="Tune Actions">•••</button>
@@ -6621,7 +6621,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-117', event)" title="Tune Actions">•••</button>
@@ -6660,7 +6660,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-1', event)" title="Tune Actions">•••</button>
@@ -6699,7 +6699,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-118', event)" title="Tune Actions">•••</button>
@@ -6738,7 +6738,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-119', event)" title="Tune Actions">•••</button>
@@ -6777,7 +6777,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-120', event)" title="Tune Actions">•••</button>
@@ -6816,7 +6816,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-121', event)" title="Tune Actions">•••</button>
@@ -6855,7 +6855,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-5', event)" title="Tune Actions">•••</button>
@@ -6894,7 +6894,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-124', event)" title="Tune Actions">•••</button>
@@ -6933,7 +6933,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-126', event)" title="Tune Actions">•••</button>
@@ -6972,7 +6972,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-127', event)" title="Tune Actions">•••</button>
@@ -7011,7 +7011,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-125', event)" title="Tune Actions">•••</button>
@@ -7050,7 +7050,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-123', event)" title="Tune Actions">•••</button>
@@ -7089,7 +7089,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476683-122', event)" title="Tune Actions">•••</button>
@@ -7128,7 +7128,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">strong</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">strong</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-128', event)" title="Tune Actions">•••</button>
@@ -7167,7 +7167,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">Roidabu</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">Roidabu</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-129', event)" title="Tune Actions">•••</button>
@@ -7206,7 +7206,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-130', event)" title="Tune Actions">•••</button>
@@ -7245,7 +7245,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-131', event)" title="Tune Actions">•••</button>
@@ -7284,7 +7284,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-132', event)" title="Tune Actions">•••</button>
@@ -7323,7 +7323,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-133', event)" title="Tune Actions">•••</button>
@@ -7362,7 +7362,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-134', event)" title="Tune Actions">•••</button>
@@ -7401,7 +7401,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-137', event)" title="Tune Actions">•••</button>
@@ -7440,7 +7440,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-138', event)" title="Tune Actions">•••</button>
@@ -7479,7 +7479,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-139', event)" title="Tune Actions">•••</button>
@@ -7518,7 +7518,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-135', event)" title="Tune Actions">•••</button>
@@ -7557,7 +7557,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-136', event)" title="Tune Actions">•••</button>
@@ -7596,7 +7596,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-140', event)" title="Tune Actions">•••</button>
@@ -7635,7 +7635,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-141', event)" title="Tune Actions">•••</button>
@@ -7674,7 +7674,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-142', event)" title="Tune Actions">•••</button>
@@ -7713,7 +7713,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-143', event)" title="Tune Actions">•••</button>
@@ -7752,7 +7752,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-144', event)" title="Tune Actions">•••</button>
@@ -7791,7 +7791,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-150', event)" title="Tune Actions">•••</button>
@@ -7830,7 +7830,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">OnesideAtom5011</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">OnesideAtom5011</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-154', event)" title="Tune Actions">•••</button>
@@ -7869,7 +7869,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-153', event)" title="Tune Actions">•••</button>
@@ -7908,7 +7908,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-146', event)" title="Tune Actions">•••</button>
@@ -7947,7 +7947,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-147', event)" title="Tune Actions">•••</button>
@@ -7986,7 +7986,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-148', event)" title="Tune Actions">•••</button>
@@ -8025,7 +8025,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-149', event)" title="Tune Actions">•••</button>
@@ -8064,7 +8064,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-152', event)" title="Tune Actions">•••</button>
@@ -8103,7 +8103,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476684-145', event)" title="Tune Actions">•••</button>
@@ -8142,7 +8142,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-2', event)" title="Tune Actions">•••</button>
@@ -8181,7 +8181,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-151', event)" title="Tune Actions">•••</button>
@@ -8220,7 +8220,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-156', event)" title="Tune Actions">•••</button>
@@ -8259,7 +8259,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-157', event)" title="Tune Actions">•••</button>
@@ -8298,7 +8298,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-158', event)" title="Tune Actions">•••</button>
@@ -8337,7 +8337,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476680-0', event)" title="Tune Actions">•••</button>
@@ -8376,7 +8376,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-160', event)" title="Tune Actions">•••</button>
@@ -8415,7 +8415,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-161', event)" title="Tune Actions">•••</button>
@@ -8454,7 +8454,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-155', event)" title="Tune Actions">•••</button>
@@ -8493,7 +8493,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">strong</span><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">strong</span></div></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-159', event)" title="Tune Actions">•••</button>
@@ -8532,7 +8532,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-162', event)" title="Tune Actions">•••</button>
@@ -8571,7 +8571,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-163', event)" title="Tune Actions">•••</button>
@@ -8610,7 +8610,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-165', event)" title="Tune Actions">•••</button>
@@ -8649,7 +8649,7 @@
           <td style="text-align:center;">
             <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
-          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-import">IMPORT</span></div></td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
             <div class="row-menu-wrap">
               <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1797693476685-164', event)" title="Tune Actions">•••</button>
@@ -8669,7 +8669,7 @@
   </div>
 
   <!-- TAB 2: SEASON PICK LIST -->
-  <div id="tab-seasonal" class="">
+  <div id="tab-seasonal" class="hidden">
     <div class="filter-panel">
       <div class="search-row">
         <div class="search-input-wrap">
@@ -21741,7 +21741,7 @@
   </div>
 </div>
 
-<div class="toast" id="toast">Imported: 168 new tunes, 464 season picks, 215 restriction entries.</div>
+<div class="toast" id="toast">Removed Import tag from 168 tunes.</div>
 <div class="ac-dropdown" id="globalAcDropdown"></div>
 
 <script id="embedded-data" type="application/json">
@@ -21762,7 +21762,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-1",
@@ -21779,7 +21779,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476680-2",
@@ -21796,7 +21796,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-3",
@@ -21813,7 +21813,7 @@
       "country": "UK",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476680-4",
@@ -21830,7 +21830,7 @@
       "country": "Italy",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476680-5",
@@ -21847,7 +21847,7 @@
       "country": "Japan",
       "favorite": true,
       "seasonUsed": false,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476680-6",
@@ -21864,7 +21864,7 @@
       "country": "UK",
       "favorite": true,
       "seasonUsed": false,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476680-7",
@@ -21881,7 +21881,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-8",
@@ -21898,7 +21898,7 @@
       "country": "USA",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476680-9",
@@ -21915,7 +21915,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-10",
@@ -21932,7 +21932,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-11",
@@ -21949,7 +21949,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-12",
@@ -21966,7 +21966,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-13",
@@ -21983,7 +21983,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-14",
@@ -22000,7 +22000,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-15",
@@ -22017,7 +22017,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-16",
@@ -22034,7 +22034,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-17",
@@ -22051,7 +22051,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-18",
@@ -22068,7 +22068,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-19",
@@ -22085,7 +22085,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-20",
@@ -22102,7 +22102,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "offmeta | Import"
+      "notes": "offmeta"
     },
     {
       "id": "t-imp-1797693476680-21",
@@ -22119,7 +22119,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-22",
@@ -22136,7 +22136,7 @@
       "country": "Germany",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-23",
@@ -22153,7 +22153,7 @@
       "country": "Germany",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-24",
@@ -22170,7 +22170,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-25",
@@ -22187,7 +22187,7 @@
       "country": "Germany",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-26",
@@ -22204,7 +22204,7 @@
       "country": "Germany",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-27",
@@ -22221,7 +22221,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-28",
@@ -22238,7 +22238,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-29",
@@ -22255,7 +22255,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-30",
@@ -22272,7 +22272,7 @@
       "country": "USA",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476680-31",
@@ -22289,7 +22289,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476680-32",
@@ -22306,7 +22306,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-33",
@@ -22323,7 +22323,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-34",
@@ -22340,7 +22340,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Kenpai TDG | Import"
+      "notes": "Kenpai TDG"
     },
     {
       "id": "t-imp-1797693476680-35",
@@ -22357,7 +22357,7 @@
       "country": "USA",
       "favorite": true,
       "seasonUsed": false,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476680-36",
@@ -22374,7 +22374,7 @@
       "country": "USA",
       "favorite": true,
       "seasonUsed": false,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476680-37",
@@ -22391,7 +22391,7 @@
       "country": "USA",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476680-38",
@@ -22408,7 +22408,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476680-39",
@@ -22425,7 +22425,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476681-40",
@@ -22442,7 +22442,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476681-41",
@@ -22459,7 +22459,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476681-42",
@@ -22476,7 +22476,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476681-43",
@@ -22493,7 +22493,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476681-44",
@@ -22510,7 +22510,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476681-45",
@@ -22527,7 +22527,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476681-46",
@@ -22544,7 +22544,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476681-47",
@@ -22561,7 +22561,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-48",
@@ -22578,7 +22578,7 @@
       "country": "USA",
       "favorite": true,
       "seasonUsed": false,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476682-49",
@@ -22595,7 +22595,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-50",
@@ -22612,7 +22612,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-51",
@@ -22629,7 +22629,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-52",
@@ -22646,7 +22646,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-53",
@@ -22663,7 +22663,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-54",
@@ -22680,7 +22680,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-55",
@@ -22697,7 +22697,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-56",
@@ -22714,7 +22714,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "(Test) | Import"
+      "notes": "(Test)"
     },
     {
       "id": "t-imp-1797693476682-57",
@@ -22731,7 +22731,7 @@
       "country": "UK",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476682-58",
@@ -22748,7 +22748,7 @@
       "country": "USA",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476682-59",
@@ -22765,7 +22765,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-60",
@@ -22782,7 +22782,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-61",
@@ -22799,7 +22799,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-62",
@@ -22816,7 +22816,7 @@
       "country": "Japan",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476682-63",
@@ -22833,7 +22833,7 @@
       "country": "Japan",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476682-64",
@@ -22850,7 +22850,7 @@
       "country": "Japan",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476682-65",
@@ -22867,7 +22867,7 @@
       "country": "Japan",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476682-66",
@@ -22884,7 +22884,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-67",
@@ -22901,7 +22901,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-68",
@@ -22918,7 +22918,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-69",
@@ -22935,7 +22935,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-70",
@@ -22952,7 +22952,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-71",
@@ -22969,7 +22969,7 @@
       "country": "Sweden",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-72",
@@ -22986,7 +22986,7 @@
       "country": "Austria",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-73",
@@ -23003,7 +23003,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-74",
@@ -23020,7 +23020,7 @@
       "country": "Italy",
       "favorite": true,
       "seasonUsed": false,
-      "notes": "strong | Import"
+      "notes": "strong"
     },
     {
       "id": "t-imp-1797693476682-75",
@@ -23037,7 +23037,7 @@
       "country": "Italy",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476682-76",
@@ -23054,7 +23054,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476682-77",
@@ -23071,7 +23071,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-78",
@@ -23088,7 +23088,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-79",
@@ -23105,7 +23105,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-80",
@@ -23122,7 +23122,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-81",
@@ -23139,7 +23139,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476682-82",
@@ -23156,7 +23156,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-83",
@@ -23173,7 +23173,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "offmeta | Import"
+      "notes": "offmeta"
     },
     {
       "id": "t-imp-1797693476682-84",
@@ -23190,7 +23190,7 @@
       "country": "Italy",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476682-85",
@@ -23207,7 +23207,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-86",
@@ -23224,7 +23224,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-87",
@@ -23241,7 +23241,7 @@
       "country": "Italy",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476682-88",
@@ -23258,7 +23258,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-89",
@@ -23275,7 +23275,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-90",
@@ -23292,7 +23292,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-91",
@@ -23309,7 +23309,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-92",
@@ -23326,7 +23326,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476682-93",
@@ -23343,7 +23343,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-94",
@@ -23360,7 +23360,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-95",
@@ -23377,7 +23377,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-96",
@@ -23394,7 +23394,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476683-97",
@@ -23411,7 +23411,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-98",
@@ -23428,7 +23428,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-99",
@@ -23445,7 +23445,7 @@
       "country": "UK",
       "favorite": true,
       "seasonUsed": false,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476683-100",
@@ -23462,7 +23462,7 @@
       "country": "Japan",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476683-101",
@@ -23479,7 +23479,7 @@
       "country": "Japan",
       "favorite": true,
       "seasonUsed": false,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476683-102",
@@ -23496,7 +23496,7 @@
       "country": "Japan",
       "favorite": true,
       "seasonUsed": false,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476683-103",
@@ -23513,7 +23513,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-104",
@@ -23530,7 +23530,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-105",
@@ -23547,7 +23547,7 @@
       "country": "Japan",
       "favorite": true,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-106",
@@ -23564,7 +23564,7 @@
       "country": "Japan",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476683-107",
@@ -23581,7 +23581,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-108",
@@ -23598,7 +23598,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-109",
@@ -23615,7 +23615,7 @@
       "country": "UK",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-110",
@@ -23632,7 +23632,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476683-111",
@@ -23649,7 +23649,7 @@
       "country": "UK",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476683-112",
@@ -23666,7 +23666,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-113",
@@ -23683,7 +23683,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-114",
@@ -23700,7 +23700,7 @@
       "country": "Germany",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476683-115",
@@ -23717,7 +23717,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-116",
@@ -23734,7 +23734,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-117",
@@ -23751,7 +23751,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-118",
@@ -23768,7 +23768,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-119",
@@ -23785,7 +23785,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-120",
@@ -23802,7 +23802,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-121",
@@ -23819,7 +23819,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-122",
@@ -23836,7 +23836,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476683-123",
@@ -23853,7 +23853,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-124",
@@ -23870,7 +23870,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-125",
@@ -23887,7 +23887,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-126",
@@ -23904,7 +23904,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-127",
@@ -23921,7 +23921,7 @@
       "country": "Japan",
       "favorite": true,
       "seasonUsed": false,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476684-128",
@@ -23938,7 +23938,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "strong | Import"
+      "notes": "strong"
     },
     {
       "id": "t-imp-1797693476684-129",
@@ -23955,7 +23955,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Roidabu | Import"
+      "notes": "Roidabu"
     },
     {
       "id": "t-imp-1797693476684-130",
@@ -23972,7 +23972,7 @@
       "country": "Germany",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-131",
@@ -23989,7 +23989,7 @@
       "country": "Germany",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-132",
@@ -24006,7 +24006,7 @@
       "country": "Italy",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-133",
@@ -24023,7 +24023,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-134",
@@ -24040,7 +24040,7 @@
       "country": "Germany",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-135",
@@ -24057,7 +24057,7 @@
       "country": "Germany",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-136",
@@ -24074,7 +24074,7 @@
       "country": "Germany",
       "favorite": true,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476684-137",
@@ -24091,7 +24091,7 @@
       "country": "Germany",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-138",
@@ -24108,7 +24108,7 @@
       "country": "Germany",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-139",
@@ -24125,7 +24125,7 @@
       "country": "Germany",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-140",
@@ -24142,7 +24142,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-141",
@@ -24159,7 +24159,7 @@
       "country": "France",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-142",
@@ -24176,7 +24176,7 @@
       "country": "France",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-143",
@@ -24193,7 +24193,7 @@
       "country": "France",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-144",
@@ -24210,7 +24210,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476684-145",
@@ -24227,7 +24227,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-146",
@@ -24244,7 +24244,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-147",
@@ -24261,7 +24261,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-148",
@@ -24278,7 +24278,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-149",
@@ -24295,7 +24295,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-150",
@@ -24312,7 +24312,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-151",
@@ -24329,7 +24329,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-152",
@@ -24346,7 +24346,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-153",
@@ -24363,7 +24363,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-154",
@@ -24380,7 +24380,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "OnesideAtom5011 | Import"
+      "notes": "OnesideAtom5011"
     },
     {
       "id": "t-imp-1797693476685-155",
@@ -24397,7 +24397,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-156",
@@ -24414,7 +24414,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-157",
@@ -24431,7 +24431,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-158",
@@ -24448,7 +24448,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476685-159",
@@ -24465,7 +24465,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "strong | Import"
+      "notes": "strong"
     },
     {
       "id": "t-imp-1797693476685-160",
@@ -24482,7 +24482,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-161",
@@ -24499,7 +24499,7 @@
       "country": "Japan",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-162",
@@ -24516,7 +24516,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-163",
@@ -24533,7 +24533,7 @@
       "country": "UK",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-164",
@@ -24550,7 +24550,7 @@
       "country": "Germany",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-165",
@@ -24567,7 +24567,7 @@
       "country": "Germany",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "Import"
+      "notes": ""
     },
     {
       "id": "t-imp-1797693476685-166",
@@ -24584,7 +24584,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": true,
-      "notes": "meta | Import"
+      "notes": "meta"
     },
     {
       "id": "t-imp-1797693476685-167",
@@ -24601,7 +24601,7 @@
       "country": "USA",
       "favorite": false,
       "seasonUsed": false,
-      "notes": "meta | Import"
+      "notes": "meta"
     }
   ],
   "seasonalPicks": [
