@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36596162/README.md)
 # FH6 Tuning & Seasonal Hub
 
 ![Local-First SPA](https://img.shields.io/badge/Architecture-Local--First%20Single--File%20SPA-f43f5e?style=flat-square)
