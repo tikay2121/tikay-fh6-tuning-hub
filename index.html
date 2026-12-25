@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- FH6 Tuning & Seasonal Hub – built by TiKay21 – fan-made, not affiliated with Microsoft / Playground Games -->
-<html lang="en" style="--header-offset: 46.423614501953125px;"><head>
+<html lang="en" style="--header-offset: 48.609375px;"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FH6 Tuning &amp; Seasonal Hub</title>
@@ -1638,10 +1638,10 @@
 
     <div class="nav-tabs">
       <button class="nav-tab active" data-tab="tunings" onclick="switchTab('tunings')">
-        Tune Catalog <span class="tab-count" id="navTuningCount">169</span>
+        Tune Catalog <span class="tab-count" id="navTuningCount">172</span>
       </button>
       <button class="nav-tab" data-tab="seasonal" onclick="switchTab('seasonal')">
-        Season Pick List <span class="tab-count" id="navSeasonalCount">489</span>
+        Season Pick List <span class="tab-count" id="navSeasonalCount">517</span>
       </button>
       <button class="nav-tab" data-tab="coverage" onclick="switchTab('coverage')">
         Coverage Matrix
@@ -1674,28 +1674,28 @@
         <div class="kpi-label">Saved Tunes</div>
         <div class="kpi-sub" id="kpiMakesCount">49 Manufacturers</div>
       </div>
-      <div class="kpi-value" id="kpiTotalTunings">169</div>
+      <div class="kpi-value" id="kpiTotalTunings">172</div>
     </div>
     <div class="kpi-card">
       <div>
         <div class="kpi-label">Filtered Matches</div>
         <div class="kpi-sub">Shown below</div>
       </div>
-      <div class="kpi-value" id="kpiFilteredTunings">169</div>
+      <div class="kpi-value" id="kpiFilteredTunings">172</div>
     </div>
     <div class="kpi-card">
       <div>
         <div class="kpi-label">Used in Season Picks</div>
         <div class="kpi-sub">Auto-synced</div>
       </div>
-      <div class="kpi-value" id="kpiSeasonUsed">136</div>
+      <div class="kpi-value" id="kpiSeasonUsed">140</div>
     </div>
     <div class="kpi-card">
       <div>
         <div class="kpi-label">Season Pick Entries</div>
-        <div class="kpi-sub" id="kpiSeasonCount">Across 26 Seasons</div>
+        <div class="kpi-sub" id="kpiSeasonCount">Across 27 Seasons</div>
       </div>
-      <div class="kpi-value" id="kpiSeasonalEntries">489</div>
+      <div class="kpi-value" id="kpiSeasonalEntries">517</div>
     </div>
   </div>
 
@@ -6264,6 +6264,45 @@
         <tr class="open-tune-row">
           <td>
             <div style="display:flex; align-items:center; gap:0.35rem;">
+              <button type="button" class="fav-star-btn " onclick="toggleTuneFavorite('t-imp-1798206304036-106')" title="Mark as Favorite">☆</button>
+              <span class="cell-muted">Modern Sports Cars</span>
+            </div>
+          </td>
+          <td class="cell-muted">2022</td>
+          <td class="cell-text">Mazda</td>
+          <td>
+            <div class="car-title">MX-5 Miata RF</div>
+          </td>
+          <td><span class="pi-badge pi-S1"><span class="pi-letter">S1</span><span class="pi-num">800</span></span></td>
+          <td><span class="tag-pill disc-drift">Drift</span></td>
+          <td class="cell-muted">Japan</td>
+          <td>
+            <div class="code-stack">
+              <button type="button" class="sharecode-btn" onclick="copySharecode('325 774 084', this)"><span>325 774 084</span><span class="copy-hint">COPY</span></button>
+              
+            </div>
+          </td>
+          <td style="text-align:center;">
+            <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
+          </td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">Kenpai TDG</span></div></td>
+          <td>
+            <div class="row-menu-wrap">
+              <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1798206304036-106', event)" title="Tune Actions">•••</button>
+              <div class="row-dropdown " id="row-menu-t-imp-1798206304036-106">
+                <button type="button" class="row-dd-item" onclick="toggleTuneFavorite('t-imp-1798206304036-106')">Mark Favorite</button>
+                <button type="button" class="row-dd-item" onclick="openTuningModal('t-imp-1798206304036-106')">Edit Tune</button>
+                <button type="button" class="row-dd-item" onclick="quickAddTuneToSeasonal('t-imp-1798206304036-106')">+ Season Pick</button>
+                <div class="row-dd-sep"></div>
+                <button type="button" class="row-dd-item danger" onclick="requestDeleteTuning('t-imp-1798206304036-106')">Delete Tune</button>
+              </div>
+            </div>
+          </td>
+        </tr>
+      
+        <tr class="open-tune-row">
+          <td>
+            <div style="display:flex; align-items:center; gap:0.35rem;">
               <button type="button" class="fav-star-btn is-fav" onclick="toggleTuneFavorite('t-imp-1797711435184-111')" title="Remove from Favorites">★</button>
               <span class="cell-muted">Track Toys</span>
             </div>
@@ -7453,7 +7492,7 @@
             </div>
           </td>
           <td style="text-align:center;">
-            <span class="season-status-pill " title="Not yet used in Season Pick List">—</span>
+            <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
           </td>
           <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td>
@@ -8409,6 +8448,45 @@
         <tr class="open-tune-row">
           <td>
             <div style="display:flex; align-items:center; gap:0.35rem;">
+              <button type="button" class="fav-star-btn " onclick="toggleTuneFavorite('t-imp-1798206304037-165')" title="Mark as Favorite">☆</button>
+              <span class="cell-muted">Retro Super Saloons</span>
+            </div>
+          </td>
+          <td class="cell-muted">2005</td>
+          <td class="cell-text">Toyota</td>
+          <td>
+            <div class="car-title">Crown Super Deluxe Taxi</div>
+          </td>
+          <td><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></td>
+          <td><span class="tag-pill disc-drift">Drift</span></td>
+          <td class="cell-muted">Japan</td>
+          <td>
+            <div class="code-stack">
+              <button type="button" class="sharecode-btn" onclick="copySharecode('729 290 083', this)"><span>729 290 083</span><span class="copy-hint">COPY</span></button>
+              
+            </div>
+          </td>
+          <td style="text-align:center;">
+            <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
+          </td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">Awes0me Beau</span></div></td>
+          <td>
+            <div class="row-menu-wrap">
+              <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1798206304037-165', event)" title="Tune Actions">•••</button>
+              <div class="row-dropdown " id="row-menu-t-imp-1798206304037-165">
+                <button type="button" class="row-dd-item" onclick="toggleTuneFavorite('t-imp-1798206304037-165')">Mark Favorite</button>
+                <button type="button" class="row-dd-item" onclick="openTuningModal('t-imp-1798206304037-165')">Edit Tune</button>
+                <button type="button" class="row-dd-item" onclick="quickAddTuneToSeasonal('t-imp-1798206304037-165')">+ Season Pick</button>
+                <div class="row-dd-sep"></div>
+                <button type="button" class="row-dd-item danger" onclick="requestDeleteTuning('t-imp-1798206304037-165')">Delete Tune</button>
+              </div>
+            </div>
+          </td>
+        </tr>
+      
+        <tr class="open-tune-row">
+          <td>
+            <div style="display:flex; align-items:center; gap:0.35rem;">
               <button type="button" class="fav-star-btn " onclick="toggleTuneFavorite('t-imp-1797711435187-160')" title="Mark as Favorite">☆</button>
               <span class="cell-muted">Modern Sports Cars</span>
             </div>
@@ -8518,6 +8596,45 @@
                 <button type="button" class="row-dd-item" onclick="quickAddTuneToSeasonal('t-imp-1797711435186-155')">+ Season Pick</button>
                 <div class="row-dd-sep"></div>
                 <button type="button" class="row-dd-item danger" onclick="requestDeleteTuning('t-imp-1797711435186-155')">Delete Tune</button>
+              </div>
+            </div>
+          </td>
+        </tr>
+      
+        <tr class="open-tune-row">
+          <td>
+            <div style="display:flex; align-items:center; gap:0.35rem;">
+              <button type="button" class="fav-star-btn " onclick="toggleTuneFavorite('t-imp-1798206304037-158')" title="Mark as Favorite">☆</button>
+              <span class="cell-muted">Retro Sports Cars</span>
+            </div>
+          </td>
+          <td class="cell-muted">1985</td>
+          <td class="cell-text">Toyota</td>
+          <td>
+            <div class="car-title">Sprinter Trueno GT Apex</div>
+          </td>
+          <td><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></td>
+          <td><span class="tag-pill disc-drift">Drift</span></td>
+          <td class="cell-muted">Japan</td>
+          <td>
+            <div class="code-stack">
+              <button type="button" class="sharecode-btn" onclick="copySharecode('135 462 822', this)"><span>135 462 822</span><span class="copy-hint">COPY</span></button>
+              
+            </div>
+          </td>
+          <td style="text-align:center;">
+            <span class="season-status-pill active" title="Used in Season Pick List">✓</span>
+          </td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">Awes0me Beau</span></div></td>
+          <td>
+            <div class="row-menu-wrap">
+              <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1798206304037-158', event)" title="Tune Actions">•••</button>
+              <div class="row-dropdown " id="row-menu-t-imp-1798206304037-158">
+                <button type="button" class="row-dd-item" onclick="toggleTuneFavorite('t-imp-1798206304037-158')">Mark Favorite</button>
+                <button type="button" class="row-dd-item" onclick="openTuningModal('t-imp-1798206304037-158')">Edit Tune</button>
+                <button type="button" class="row-dd-item" onclick="quickAddTuneToSeasonal('t-imp-1798206304037-158')">+ Season Pick</button>
+                <div class="row-dd-sep"></div>
+                <button type="button" class="row-dd-item danger" onclick="requestDeleteTuning('t-imp-1798206304037-158')">Delete Tune</button>
               </div>
             </div>
           </td>
@@ -8745,10 +8862,18 @@
         <div id="seasonSidebarList">
       <button class="season-item " onclick="selectSeason('ALL')">
         <span>All Seasons</span>
-        <span class="tab-count">489</span>
+        <span class="tab-count">517</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="0" data-season-name="Season 8-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 8-3 Winter')">
+      <button class="season-item active" draggable="true" data-season-idx="0" data-season-name="Season 8-4 Spring" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 8-4 Spring')">
+        <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
+          <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
+          <span style="overflow:hidden; text-overflow:ellipsis;">Season 8-4 Spring</span>
+        </span>
+        <span class="tab-count">28</span>
+      </button>
+    
+      <button class="season-item " draggable="true" data-season-idx="1" data-season-name="Season 8-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 8-3 Winter')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 8-3 Winter</span>
@@ -8756,7 +8881,7 @@
         <span class="tab-count">37</span>
       </button>
     
-      <button class="season-item active" draggable="true" data-season-idx="1" data-season-name="Season 8-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 8-2 Autumn')">
+      <button class="season-item " draggable="true" data-season-idx="2" data-season-name="Season 8-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 8-2 Autumn')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 8-2 Autumn</span>
@@ -8764,7 +8889,7 @@
         <span class="tab-count">26</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="2" data-season-name="Season 8-1 Summer" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 8-1 Summer')">
+      <button class="season-item " draggable="true" data-season-idx="3" data-season-name="Season 8-1 Summer" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 8-1 Summer')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 8-1 Summer</span>
@@ -8772,7 +8897,7 @@
         <span class="tab-count">29</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="3" data-season-name="Season 7-4 Spring" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 7-4 Spring')">
+      <button class="season-item " draggable="true" data-season-idx="4" data-season-name="Season 7-4 Spring" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 7-4 Spring')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 7-4 Spring</span>
@@ -8780,7 +8905,7 @@
         <span class="tab-count">10</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="4" data-season-name="Season 7-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 7-3 Winter')">
+      <button class="season-item " draggable="true" data-season-idx="5" data-season-name="Season 7-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 7-3 Winter')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 7-3 Winter</span>
@@ -8788,7 +8913,7 @@
         <span class="tab-count">7</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="5" data-season-name="Season 7-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 7-2 Autumn')">
+      <button class="season-item " draggable="true" data-season-idx="6" data-season-name="Season 7-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 7-2 Autumn')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 7-2 Autumn</span>
@@ -8796,7 +8921,7 @@
         <span class="tab-count">10</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="6" data-season-name="Season 7-1 Summer" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 7-1 Summer')">
+      <button class="season-item " draggable="true" data-season-idx="7" data-season-name="Season 7-1 Summer" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 7-1 Summer')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 7-1 Summer</span>
@@ -8804,7 +8929,7 @@
         <span class="tab-count">18</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="7" data-season-name="Season 6-4 Spring" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 6-4 Spring')">
+      <button class="season-item " draggable="true" data-season-idx="8" data-season-name="Season 6-4 Spring" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 6-4 Spring')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 6-4 Spring</span>
@@ -8812,7 +8937,7 @@
         <span class="tab-count">13</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="8" data-season-name="Season 6-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 6-3 Winter')">
+      <button class="season-item " draggable="true" data-season-idx="9" data-season-name="Season 6-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 6-3 Winter')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 6-3 Winter</span>
@@ -8820,7 +8945,7 @@
         <span class="tab-count">24</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="9" data-season-name="Season 6-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 6-2 Autumn')">
+      <button class="season-item " draggable="true" data-season-idx="10" data-season-name="Season 6-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 6-2 Autumn')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 6-2 Autumn</span>
@@ -8828,7 +8953,7 @@
         <span class="tab-count">10</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="10" data-season-name="Season 6-1 Summer" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 6-1 Summer')">
+      <button class="season-item " draggable="true" data-season-idx="11" data-season-name="Season 6-1 Summer" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 6-1 Summer')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 6-1 Summer</span>
@@ -8836,7 +8961,7 @@
         <span class="tab-count">16</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="11" data-season-name="Season 5-4 Spring" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 5-4 Spring')">
+      <button class="season-item " draggable="true" data-season-idx="12" data-season-name="Season 5-4 Spring" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 5-4 Spring')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 5-4 Spring</span>
@@ -8844,7 +8969,7 @@
         <span class="tab-count">20</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="12" data-season-name="Season 5-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 5-3 Winter')">
+      <button class="season-item " draggable="true" data-season-idx="13" data-season-name="Season 5-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 5-3 Winter')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 5-3 Winter</span>
@@ -8852,7 +8977,7 @@
         <span class="tab-count">14</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="13" data-season-name="Season 5-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 5-2 Autumn')">
+      <button class="season-item " draggable="true" data-season-idx="14" data-season-name="Season 5-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 5-2 Autumn')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 5-2 Autumn</span>
@@ -8860,7 +8985,7 @@
         <span class="tab-count">27</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="14" data-season-name="Season 5-1 Summer" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 5-1 Summer')">
+      <button class="season-item " draggable="true" data-season-idx="15" data-season-name="Season 5-1 Summer" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 5-1 Summer')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 5-1 Summer</span>
@@ -8868,7 +8993,7 @@
         <span class="tab-count">15</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="15" data-season-name="Season 4-4 Spring" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 4-4 Spring')">
+      <button class="season-item " draggable="true" data-season-idx="16" data-season-name="Season 4-4 Spring" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 4-4 Spring')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 4-4 Spring</span>
@@ -8876,7 +9001,7 @@
         <span class="tab-count">25</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="16" data-season-name="Season 4-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 4-3 Winter')">
+      <button class="season-item " draggable="true" data-season-idx="17" data-season-name="Season 4-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 4-3 Winter')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 4-3 Winter</span>
@@ -8884,7 +9009,7 @@
         <span class="tab-count">10</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="17" data-season-name="Season 4-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 4-2 Autumn')">
+      <button class="season-item " draggable="true" data-season-idx="18" data-season-name="Season 4-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 4-2 Autumn')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 4-2 Autumn</span>
@@ -8892,7 +9017,7 @@
         <span class="tab-count">11</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="18" data-season-name="Season 4-1 Summer" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 4-1 Summer')">
+      <button class="season-item " draggable="true" data-season-idx="19" data-season-name="Season 4-1 Summer" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 4-1 Summer')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 4-1 Summer</span>
@@ -8900,7 +9025,7 @@
         <span class="tab-count">11</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="19" data-season-name="Season 3-4 Spring" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 3-4 Spring')">
+      <button class="season-item " draggable="true" data-season-idx="20" data-season-name="Season 3-4 Spring" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 3-4 Spring')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 3-4 Spring</span>
@@ -8908,7 +9033,7 @@
         <span class="tab-count">15</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="20" data-season-name="Season 3-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 3-3 Winter')">
+      <button class="season-item " draggable="true" data-season-idx="21" data-season-name="Season 3-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 3-3 Winter')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 3-3 Winter</span>
@@ -8916,7 +9041,7 @@
         <span class="tab-count">25</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="21" data-season-name="Season 3-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 3-2 Autumn')">
+      <button class="season-item " draggable="true" data-season-idx="22" data-season-name="Season 3-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 3-2 Autumn')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 3-2 Autumn</span>
@@ -8924,7 +9049,7 @@
         <span class="tab-count">30</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="22" data-season-name="Season 3-1 Summer" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 3-1 Summer')">
+      <button class="season-item " draggable="true" data-season-idx="23" data-season-name="Season 3-1 Summer" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 3-1 Summer')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 3-1 Summer</span>
@@ -8932,7 +9057,7 @@
         <span class="tab-count">24</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="23" data-season-name="Season 2-4 Spring" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 2-4 Spring')">
+      <button class="season-item " draggable="true" data-season-idx="24" data-season-name="Season 2-4 Spring" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 2-4 Spring')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 2-4 Spring</span>
@@ -8940,7 +9065,7 @@
         <span class="tab-count">20</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="24" data-season-name="Season 2-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 2-3 Winter')">
+      <button class="season-item " draggable="true" data-season-idx="25" data-season-name="Season 2-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 2-3 Winter')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 2-3 Winter</span>
@@ -8948,7 +9073,7 @@
         <span class="tab-count">12</span>
       </button>
     
-      <button class="season-item " draggable="true" data-season-idx="25" data-season-name="Season 2-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 2-2 Autumn')">
+      <button class="season-item " draggable="true" data-season-idx="26" data-season-name="Season 2-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 2-2 Autumn')">
         <span style="display:flex; align-items:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 2-2 Autumn</span>
@@ -8958,21 +9083,21 @@
     </div>
       </aside>
       <main id="seasonalEventsContainer">
-      <div class="event-section " id="ev-grp-0" draggable="true" data-ev-season="Season 8-2 Autumn" data-ev-name="1-Weekly Car" ondragstart="handleEventDragStart(event)" ondragover="handleEventDragOver(event)" ondragleave="handleEventDragLeave(event)" ondrop="handleEventDrop(event)" ondragend="handleEventDragEnd(event)">
+      <div class="event-section " id="ev-grp-0" draggable="true" data-ev-season="Season 8-4 Spring" data-ev-name="1-Weekly Car" ondragstart="handleEventDragStart(event)" ondragover="handleEventDragOver(event)" ondragleave="handleEventDragLeave(event)" ondrop="handleEventDrop(event)" ondragend="handleEventDragEnd(event)">
         <div class="event-section-header" onclick="document.getElementById('ev-grp-0').classList.toggle('collapsed')">
           <div class="event-title-wrap">
             <span class="event-drag-handle" title="Drag to reorder event" onclick="event.stopPropagation()">⋮⋮</span>
             <span class="event-chevron">▼</span>
             <div>
-              <div class="event-season-tag">Season 8-2 Autumn</div>
+              <div class="event-season-tag">Season 8-4 Spring</div>
               <div class="event-name">1-Weekly Car</div>
             </div>
           </div>
           <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;" onclick="event.stopPropagation()">
             
             
-            <button type="button" class="btn btn-sm" onclick="openEditEventModal('Season 8-2 Autumn', '1-Weekly Car')" title="Edit event name, restriction, discipline or re-run Tuning Finder">Edit Event</button>
-            <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteEventGroup('Season 8-2 Autumn', '1-Weekly Car')" title="Delete entire event">✕</button>
+            <button type="button" class="btn btn-sm" onclick="openEditEventModal('Season 8-4 Spring', '1-Weekly Car')" title="Edit event name, restriction, discipline or re-run Tuning Finder">Edit Event</button>
+            <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteEventGroup('Season 8-4 Spring', '1-Weekly Car')" title="Delete entire event">✕</button>
           </div>
         </div>
         <div class="event-body">
@@ -8987,55 +9112,38 @@
               <div class="sp-grid-row">
                 <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
                   
-                  <span class="car-title">2024 Nissan Z Nismo</span>
+                  <span class="car-title">2019 Porsche 911 Carrera S</span>
                   
-                  <span class="badge-tuner">strong</span>
-                </div>
-                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
-                <div><span class="tag-pill disc-road">Road Race</span></div>
-                <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('129 124 831', this)"><span>129 124 831</span><span class="copy-hint">COPY</span></button>
-                </div>
-                <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-37')" title="Remove pick">✕</button>
-                </div>
-              </div>
-            
-              <div class="sp-grid-row">
-                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
                   
-                  <span class="car-title">2024 Nissan Z Nismo</span>
-                  
-                  <span class="badge-tuner">Roidabu</span>
                 </div>
                 <div><span class="pi-badge pi-S1"><span class="pi-letter">S1</span><span class="pi-num">800</span></span></div>
-                <div><span class="tag-pill disc-drift">Drift</span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
                 <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('173 434 447', this)"><span>173 434 447</span><span class="copy-hint">COPY</span></button>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('181 387 754', this)"><span>181 387 754</span><span class="copy-hint">COPY</span></button>
                 </div>
                 <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-38')" title="Remove pick">✕</button>
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577275-0-0')" title="Remove pick">✕</button>
                 </div>
               </div>
             
         </div>
       </div>
     
-      <div class="event-section " id="ev-grp-1" draggable="true" data-ev-season="Season 8-2 Autumn" data-ev-name="2-The Trial" ondragstart="handleEventDragStart(event)" ondragover="handleEventDragOver(event)" ondragleave="handleEventDragLeave(event)" ondrop="handleEventDrop(event)" ondragend="handleEventDragEnd(event)">
+      <div class="event-section " id="ev-grp-1" draggable="true" data-ev-season="Season 8-4 Spring" data-ev-name="2-The Trial" ondragstart="handleEventDragStart(event)" ondragover="handleEventDragOver(event)" ondragleave="handleEventDragLeave(event)" ondrop="handleEventDrop(event)" ondragend="handleEventDragEnd(event)">
         <div class="event-section-header" onclick="document.getElementById('ev-grp-1').classList.toggle('collapsed')">
           <div class="event-title-wrap">
             <span class="event-drag-handle" title="Drag to reorder event" onclick="event.stopPropagation()">⋮⋮</span>
             <span class="event-chevron">▼</span>
             <div>
-              <div class="event-season-tag">Season 8-2 Autumn</div>
+              <div class="event-season-tag">Season 8-4 Spring</div>
               <div class="event-name">2-The Trial</div>
             </div>
           </div>
           <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;" onclick="event.stopPropagation()">
-            <span class="event-restriction">Sports Utility Heroes</span>
+            <span class="event-restriction">Toyota</span>
             <span class="tag-pill disc-road">Road Race</span>
-            <button type="button" class="btn btn-sm" onclick="openEditEventModal('Season 8-2 Autumn', '2-The Trial')" title="Edit event name, restriction, discipline or re-run Tuning Finder">Edit Event</button>
-            <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteEventGroup('Season 8-2 Autumn', '2-The Trial')" title="Delete entire event">✕</button>
+            <button type="button" class="btn btn-sm" onclick="openEditEventModal('Season 8-4 Spring', '2-The Trial')" title="Edit event name, restriction, discipline or re-run Tuning Finder">Edit Event</button>
+            <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteEventGroup('Season 8-4 Spring', '2-The Trial')" title="Delete entire event">✕</button>
           </div>
         </div>
         <div class="event-body">
@@ -9050,72 +9158,181 @@
               <div class="sp-grid-row">
                 <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
                   
-                  <span class="car-title">2019 Lamborghini Urus</span>
+                  <span class="car-title">2005 Toyota Crown Super Deluxe Taxi</span>
                   
                   
                 </div>
-                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
                 <div><span class="tag-pill disc-road">Road Race</span></div>
                 <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('135 871 585', this)"><span>135 871 585</span><span class="copy-hint">COPY</span></button>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('111 905 685', this)"><span>111 905 685</span><span class="copy-hint">COPY</span></button>
                 </div>
                 <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-39')" title="Remove pick">✕</button>
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577275-1-0')" title="Remove pick">✕</button>
                 </div>
               </div>
             
               <div class="sp-grid-row">
                 <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
                   
-                  <span class="car-title">2015 Land Rover Range Rover Sport SVR</span>
+                  <span class="car-title">2022 Toyota GR86</span>
                   
-                  <span class="badge-meta">META</span>
+                  
                 </div>
-                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
-                <div><span class="tag-pill disc-cc">Cross-Country</span></div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
                 <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('567 504 512', this)"><span>567 504 512</span><span class="copy-hint">COPY</span></button>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('120 911 831', this)"><span>120 911 831</span><span class="copy-hint">COPY</span></button>
                 </div>
                 <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435191-433')" title="Remove pick">✕</button>
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577275-1-1')" title="Remove pick">✕</button>
                 </div>
               </div>
             
               <div class="sp-grid-row">
                 <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
                   
-                  <span class="car-title">2022 Ford Bronco Raptor</span>
+                  <span class="car-title">1991 Toyota Sera</span>
                   
                   
                 </div>
-                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
-                <div><span class="tag-pill disc-cc">Cross-Country</span></div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
                 <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('101 274 354', this)"><span>101 274 354</span><span class="copy-hint">COPY</span></button>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('491 963 899', this)"><span>491 963 899</span><span class="copy-hint">COPY</span></button>
                 </div>
                 <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435191-434')" title="Remove pick">✕</button>
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577275-1-2')" title="Remove pick">✕</button>
                 </div>
               </div>
             
         </div>
       </div>
     
-      <div class="event-section " id="ev-grp-2" draggable="true" data-ev-season="Season 8-2 Autumn" data-ev-name="3-1-Seasonal Championship" ondragstart="handleEventDragStart(event)" ondragover="handleEventDragOver(event)" ondragleave="handleEventDragLeave(event)" ondrop="handleEventDrop(event)" ondragend="handleEventDragEnd(event)">
+      <div class="event-section " id="ev-grp-2" draggable="true" data-ev-season="Season 8-4 Spring" data-ev-name="3-1-Seasonal Championship" ondragstart="handleEventDragStart(event)" ondragover="handleEventDragOver(event)" ondragleave="handleEventDragLeave(event)" ondrop="handleEventDrop(event)" ondragend="handleEventDragEnd(event)">
         <div class="event-section-header" onclick="document.getElementById('ev-grp-2').classList.toggle('collapsed')">
           <div class="event-title-wrap">
             <span class="event-drag-handle" title="Drag to reorder event" onclick="event.stopPropagation()">⋮⋮</span>
             <span class="event-chevron">▼</span>
             <div>
-              <div class="event-season-tag">Season 8-2 Autumn</div>
+              <div class="event-season-tag">Season 8-4 Spring</div>
               <div class="event-name">3-1-Seasonal Championship</div>
             </div>
           </div>
           <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;" onclick="event.stopPropagation()">
-            <span class="event-restriction">Porsche</span>
+            <span class="event-restriction">Pickups &amp; 4x4's</span>
+            <span class="tag-pill disc-cc">Cross-Country</span>
+            <button type="button" class="btn btn-sm" onclick="openEditEventModal('Season 8-4 Spring', '3-1-Seasonal Championship')" title="Edit event name, restriction, discipline or re-run Tuning Finder">Edit Event</button>
+            <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteEventGroup('Season 8-4 Spring', '3-1-Seasonal Championship')" title="Delete entire event">✕</button>
+          </div>
+        </div>
+        <div class="event-body">
+          <div class="sp-grid-header">
+            <div>Eligible Car</div>
+            <div>Class / PI</div>
+            <div>Discipline</div>
+            <div>Sharecode</div>
+            <div style="text-align:right;">Action</div>
+          </div>
+          
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">2020 Chevrolet Silverado LT Trail Boss</span>
+                  
+                  <span class="badge-meta">META</span>
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-cc">Cross-Country</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('121 751 684', this)"><span>121 751 684</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577275-2-0')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+        </div>
+      </div>
+    
+      <div class="event-section " id="ev-grp-3" draggable="true" data-ev-season="Season 8-4 Spring" data-ev-name="3-2-Seasonal Championship" ondragstart="handleEventDragStart(event)" ondragover="handleEventDragOver(event)" ondragleave="handleEventDragLeave(event)" ondrop="handleEventDrop(event)" ondragend="handleEventDragEnd(event)">
+        <div class="event-section-header" onclick="document.getElementById('ev-grp-3').classList.toggle('collapsed')">
+          <div class="event-title-wrap">
+            <span class="event-drag-handle" title="Drag to reorder event" onclick="event.stopPropagation()">⋮⋮</span>
+            <span class="event-chevron">▼</span>
+            <div>
+              <div class="event-season-tag">Season 8-4 Spring</div>
+              <div class="event-name">3-2-Seasonal Championship</div>
+            </div>
+          </div>
+          <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;" onclick="event.stopPropagation()">
+            <span class="event-restriction">BMW</span>
             <span class="tag-pill disc-road">Road Race</span>
-            <button type="button" class="btn btn-sm" onclick="openEditEventModal('Season 8-2 Autumn', '3-1-Seasonal Championship')" title="Edit event name, restriction, discipline or re-run Tuning Finder">Edit Event</button>
-            <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteEventGroup('Season 8-2 Autumn', '3-1-Seasonal Championship')" title="Delete entire event">✕</button>
+            <button type="button" class="btn btn-sm" onclick="openEditEventModal('Season 8-4 Spring', '3-2-Seasonal Championship')" title="Edit event name, restriction, discipline or re-run Tuning Finder">Edit Event</button>
+            <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteEventGroup('Season 8-4 Spring', '3-2-Seasonal Championship')" title="Delete entire event">✕</button>
+          </div>
+        </div>
+        <div class="event-body">
+          <div class="sp-grid-header">
+            <div>Eligible Car</div>
+            <div>Class / PI</div>
+            <div>Discipline</div>
+            <div>Sharecode</div>
+            <div style="text-align:right;">Action</div>
+          </div>
+          
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">2002 BMW 2002 Turbo</span>
+                  
+                  
+                </div>
+                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('179 148 226', this)"><span>179 148 226</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-3-0')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">2020 BMW M2 Competition Coupé</span>
+                  
+                  
+                </div>
+                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('113 935 987', this)"><span>113 935 987</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-3-1')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+        </div>
+      </div>
+    
+      <div class="event-section " id="ev-grp-4" draggable="true" data-ev-season="Season 8-4 Spring" data-ev-name="PR" ondragstart="handleEventDragStart(event)" ondragover="handleEventDragOver(event)" ondragleave="handleEventDragLeave(event)" ondrop="handleEventDrop(event)" ondragend="handleEventDragEnd(event)">
+        <div class="event-section-header" onclick="document.getElementById('ev-grp-4').classList.toggle('collapsed')">
+          <div class="event-title-wrap">
+            <span class="event-drag-handle" title="Drag to reorder event" onclick="event.stopPropagation()">⋮⋮</span>
+            <span class="event-chevron">▼</span>
+            <div>
+              <div class="event-season-tag">Season 8-4 Spring</div>
+              <div class="event-name">PR</div>
+            </div>
+          </div>
+          <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;" onclick="event.stopPropagation()">
+            <span class="event-restriction">Country: Japan</span>
+            <span class="tag-pill disc-road">Road Race</span>
+            <button type="button" class="btn btn-sm" onclick="openEditEventModal('Season 8-4 Spring', 'PR')" title="Edit event name, restriction, discipline or re-run Tuning Finder">Edit Event</button>
+            <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteEventGroup('Season 8-4 Spring', 'PR')" title="Delete entire event">✕</button>
           </div>
         </div>
         <div class="event-body">
@@ -9130,328 +9347,54 @@
               <div class="sp-grid-row">
                 <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
                   <span class="sp-fav-star" title="Favorite in Tune Catalog">★</span>
-                  <span class="car-title">2005 Porsche Cayman GT3 WTAC</span>
+                  <span class="car-title">1974 Honda Civic RS</span>
                   <span class="badge-fav">FAV</span>
                   <span class="badge-meta">META</span>
                 </div>
-                <div><span class="pi-badge pi-S1"><span class="pi-letter">S1</span><span class="pi-num">800</span></span></div>
-                <div><span class="tag-pill disc-road">Road Race</span></div>
-                <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('423 015 659', this)"><span>423 015 659</span><span class="copy-hint">COPY</span></button>
-                </div>
-                <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-40')" title="Remove pick">✕</button>
-                </div>
-              </div>
-            
-              <div class="sp-grid-row">
-                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
-                  
-                  <span class="car-title">2022 Porsche 718 Cayman GT4 RS</span>
-                  
-                  
-                </div>
-                <div><span class="pi-badge pi-S1"><span class="pi-letter">S1</span><span class="pi-num">800</span></span></div>
-                <div><span class="tag-pill disc-road">Road Race</span></div>
-                <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('120 232 402', this)"><span>120 232 402</span><span class="copy-hint">COPY</span></button>
-                </div>
-                <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-41')" title="Remove pick">✕</button>
-                </div>
-              </div>
-            
-        </div>
-      </div>
-    
-      <div class="event-section " id="ev-grp-3" draggable="true" data-ev-season="Season 8-2 Autumn" data-ev-name="3-2-Seasonal Championship" ondragstart="handleEventDragStart(event)" ondragover="handleEventDragOver(event)" ondragleave="handleEventDragLeave(event)" ondrop="handleEventDrop(event)" ondragend="handleEventDragEnd(event)">
-        <div class="event-section-header" onclick="document.getElementById('ev-grp-3').classList.toggle('collapsed')">
-          <div class="event-title-wrap">
-            <span class="event-drag-handle" title="Drag to reorder event" onclick="event.stopPropagation()">⋮⋮</span>
-            <span class="event-chevron">▼</span>
-            <div>
-              <div class="event-season-tag">Season 8-2 Autumn</div>
-              <div class="event-name">3-2-Seasonal Championship</div>
-            </div>
-          </div>
-          <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;" onclick="event.stopPropagation()">
-            <span class="event-restriction">Modern Sports Cars</span>
-            <span class="tag-pill disc-road">Road Race</span>
-            <button type="button" class="btn btn-sm" onclick="openEditEventModal('Season 8-2 Autumn', '3-2-Seasonal Championship')" title="Edit event name, restriction, discipline or re-run Tuning Finder">Edit Event</button>
-            <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteEventGroup('Season 8-2 Autumn', '3-2-Seasonal Championship')" title="Delete entire event">✕</button>
-          </div>
-        </div>
-        <div class="event-body">
-          <div class="sp-grid-header">
-            <div>Eligible Car</div>
-            <div>Class / PI</div>
-            <div>Discipline</div>
-            <div>Sharecode</div>
-            <div style="text-align:right;">Action</div>
-          </div>
-          
-              <div class="sp-grid-row">
-                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
-                  
-                  <span class="car-title">2014 Alfa Romeo 4C</span>
-                  
-                  
-                </div>
-                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
-                <div><span class="tag-pill disc-road">Road Race</span></div>
-                <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('166 544 561', this)"><span>166 544 561</span><span class="copy-hint">COPY</span></button>
-                </div>
-                <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-42')" title="Remove pick">✕</button>
-                </div>
-              </div>
-            
-              <div class="sp-grid-row">
-                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
-                  
-                  <span class="car-title">2007 Alfa Romeo 8C Competizione</span>
-                  
-                  
-                </div>
-                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
-                <div><span class="tag-pill disc-road">Road Race</span></div>
-                <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('501 540 877', this)"><span>501 540 877</span><span class="copy-hint">COPY</span></button>
-                </div>
-                <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-43')" title="Remove pick">✕</button>
-                </div>
-              </div>
-            
-              <div class="sp-grid-row">
-                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
-                  
-                  <span class="car-title">2005 Honda NSX-R GT</span>
-                  
-                  
-                </div>
-                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
-                <div><span class="tag-pill disc-road">Road Race</span></div>
-                <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('445 775 182', this)"><span>445 775 182</span><span class="copy-hint">COPY</span></button>
-                </div>
-                <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-44')" title="Remove pick">✕</button>
-                </div>
-              </div>
-            
-              <div class="sp-grid-row">
-                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
-                  
-                  <span class="car-title">2022 Mazda MX-5 Miata RF</span>
-                  
-                  
-                </div>
-                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
-                <div><span class="tag-pill disc-road">Road Race</span></div>
-                <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('876 659 670', this)"><span>876 659 670</span><span class="copy-hint">COPY</span></button>
-                </div>
-                <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-45')" title="Remove pick">✕</button>
-                </div>
-              </div>
-            
-              <div class="sp-grid-row">
-                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
-                  
-                  <span class="car-title">2024 Nissan Z Nismo</span>
-                  
-                  <span class="badge-tuner">strong</span>
-                </div>
-                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
-                <div><span class="tag-pill disc-road">Road Race</span></div>
-                <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('129 124 831', this)"><span>129 124 831</span><span class="copy-hint">COPY</span></button>
-                </div>
-                <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-46')" title="Remove pick">✕</button>
-                </div>
-              </div>
-            
-              <div class="sp-grid-row">
-                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
-                  
-                  <span class="car-title">2020 Toyota GR Supra</span>
-                  
-                  
-                </div>
-                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
-                <div><span class="tag-pill disc-road">Road Race</span></div>
-                <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('134 573 088', this)"><span>134 573 088</span><span class="copy-hint">COPY</span></button>
-                </div>
-                <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-47')" title="Remove pick">✕</button>
-                </div>
-              </div>
-            
-              <div class="sp-grid-row">
-                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
-                  
-                  <span class="car-title">2005 Honda NSX-R GT</span>
-                  
-                  
-                </div>
-                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
-                <div><span class="tag-pill disc-road">Road Race</span></div>
-                <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('176 416 228', this)"><span>176 416 228</span><span class="copy-hint">COPY</span></button>
-                </div>
-                <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435191-485')" title="Remove pick">✕</button>
-                </div>
-              </div>
-            
-              <div class="sp-grid-row">
-                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
-                  
-                  <span class="car-title">2005 Honda NSX-R GT</span>
-                  
-                  
-                </div>
-                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
-                <div><span class="tag-pill disc-road">Road Race</span></div>
-                <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('179 110 014', this)"><span>179 110 014</span><span class="copy-hint">COPY</span></button>
-                </div>
-                <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797787889347-24')" title="Remove pick">✕</button>
-                </div>
-              </div>
-            
-        </div>
-      </div>
-    
-      <div class="event-section " id="ev-grp-4" draggable="true" data-ev-season="Season 8-2 Autumn" data-ev-name="3-3-Seasonal Championship" ondragstart="handleEventDragStart(event)" ondragover="handleEventDragOver(event)" ondragleave="handleEventDragLeave(event)" ondrop="handleEventDrop(event)" ondragend="handleEventDragEnd(event)">
-        <div class="event-section-header" onclick="document.getElementById('ev-grp-4').classList.toggle('collapsed')">
-          <div class="event-title-wrap">
-            <span class="event-drag-handle" title="Drag to reorder event" onclick="event.stopPropagation()">⋮⋮</span>
-            <span class="event-chevron">▼</span>
-            <div>
-              <div class="event-season-tag">Season 8-2 Autumn</div>
-              <div class="event-name">3-3-Seasonal Championship</div>
-            </div>
-          </div>
-          <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;" onclick="event.stopPropagation()">
-            <span class="event-restriction">Rally Monsters</span>
-            <span class="tag-pill disc-rally">Rally</span>
-            <button type="button" class="btn btn-sm" onclick="openEditEventModal('Season 8-2 Autumn', '3-3-Seasonal Championship')" title="Edit event name, restriction, discipline or re-run Tuning Finder">Edit Event</button>
-            <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteEventGroup('Season 8-2 Autumn', '3-3-Seasonal Championship')" title="Delete entire event">✕</button>
-          </div>
-        </div>
-        <div class="event-body">
-          <div class="sp-grid-header">
-            <div>Eligible Car</div>
-            <div>Class / PI</div>
-            <div>Discipline</div>
-            <div>Sharecode</div>
-            <div style="text-align:right;">Action</div>
-          </div>
-          
-              <div class="sp-grid-row">
-                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
-                  
-                  <span class="car-title">1985 Ford RS200 Evolution</span>
-                  
-                  
-                </div>
-                <div><span class="pi-badge pi-S1"><span class="pi-letter">S1</span><span class="pi-num">800</span></span></div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
                 <div><span class="tag-pill disc-rally">Rally</span></div>
                 <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('341 676 809', this)"><span>341 676 809</span><span class="copy-hint">COPY</span></button>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('823 414 946', this)"><span>823 414 946</span><span class="copy-hint">COPY</span></button>
                 </div>
                 <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-48')" title="Remove pick">✕</button>
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-4-0')" title="Remove pick">✕</button>
                 </div>
               </div>
             
               <div class="sp-grid-row">
                 <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
                   
-                  <span class="car-title">2023 Lamborghini Huracán Sterrato</span>
+                  <span class="car-title">1995 Mitsubishi Lancer Evolution III GSR</span>
                   
                   
                 </div>
-                <div><span class="pi-badge pi-S1"><span class="pi-letter">S1</span><span class="pi-num">800</span></span></div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
                 <div><span class="tag-pill disc-rally">Rally</span></div>
                 <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('104 112 255', this)"><span>104 112 255</span><span class="copy-hint">COPY</span></button>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('117 040 201', this)"><span>117 040 201</span><span class="copy-hint">COPY</span></button>
                 </div>
                 <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-49')" title="Remove pick">✕</button>
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-4-1')" title="Remove pick">✕</button>
                 </div>
               </div>
             
               <div class="sp-grid-row">
                 <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
                   
-                  <span class="car-title">2023 Porsche 911 Rallye</span>
+                  <span class="car-title">2008 Mitsubishi Lancer Evolution X GSR</span>
                   
                   
                 </div>
-                <div><span class="pi-badge pi-S1"><span class="pi-letter">S1</span><span class="pi-num">800</span></span></div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
                 <div><span class="tag-pill disc-rally">Rally</span></div>
                 <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('111 462 241', this)"><span>111 462 241</span><span class="copy-hint">COPY</span></button>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('190 703 141', this)"><span>190 703 141</span><span class="copy-hint">COPY</span></button>
                 </div>
                 <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-50')" title="Remove pick">✕</button>
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-4-2')" title="Remove pick">✕</button>
                 </div>
               </div>
             
-              <div class="sp-grid-row">
-                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
-                  
-                  <span class="car-title">2018 Subaru WRX STI ARX Supercar</span>
-                  
-                  
-                </div>
-                <div><span class="pi-badge pi-S1"><span class="pi-letter">S1</span><span class="pi-num">800</span></span></div>
-                <div><span class="tag-pill disc-rally">Rally</span></div>
-                <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('960 422 027', this)"><span>960 422 027</span><span class="copy-hint">COPY</span></button>
-                </div>
-                <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-51')" title="Remove pick">✕</button>
-                </div>
-              </div>
-            
-        </div>
-      </div>
-    
-      <div class="event-section " id="ev-grp-5" draggable="true" data-ev-season="Season 8-2 Autumn" data-ev-name="PR" ondragstart="handleEventDragStart(event)" ondragover="handleEventDragOver(event)" ondragleave="handleEventDragLeave(event)" ondrop="handleEventDrop(event)" ondragend="handleEventDragEnd(event)">
-        <div class="event-section-header" onclick="document.getElementById('ev-grp-5').classList.toggle('collapsed')">
-          <div class="event-title-wrap">
-            <span class="event-drag-handle" title="Drag to reorder event" onclick="event.stopPropagation()">⋮⋮</span>
-            <span class="event-chevron">▼</span>
-            <div>
-              <div class="event-season-tag">Season 8-2 Autumn</div>
-              <div class="event-name">PR</div>
-            </div>
-          </div>
-          <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;" onclick="event.stopPropagation()">
-            <span class="event-restriction">Subaru</span>
-            <span class="tag-pill disc-rally">Rally</span>
-            <button type="button" class="btn btn-sm" onclick="openEditEventModal('Season 8-2 Autumn', 'PR')" title="Edit event name, restriction, discipline or re-run Tuning Finder">Edit Event</button>
-            <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteEventGroup('Season 8-2 Autumn', 'PR')" title="Delete entire event">✕</button>
-          </div>
-        </div>
-        <div class="event-body">
-          <div class="sp-grid-header">
-            <div>Eligible Car</div>
-            <div>Class / PI</div>
-            <div>Discipline</div>
-            <div>Sharecode</div>
-            <div style="text-align:right;">Action</div>
-          </div>
-          
               <div class="sp-grid-row">
                 <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
                   
@@ -9465,7 +9408,7 @@
                   <button type="button" class="sharecode-btn" onclick="copySharecode('767 029 741', this)"><span>767 029 741</span><span class="copy-hint">COPY</span></button>
                 </div>
                 <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-52')" title="Remove pick">✕</button>
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-4-3')" title="Remove pick">✕</button>
                 </div>
               </div>
             
@@ -9482,7 +9425,7 @@
                   <button type="button" class="sharecode-btn" onclick="copySharecode('114 594 579', this)"><span>114 594 579</span><span class="copy-hint">COPY</span></button>
                 </div>
                 <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-53')" title="Remove pick">✕</button>
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-4-4')" title="Remove pick">✕</button>
                 </div>
               </div>
             
@@ -9499,7 +9442,7 @@
                   <button type="button" class="sharecode-btn" onclick="copySharecode('493 159 623', this)"><span>493 159 623</span><span class="copy-hint">COPY</span></button>
                 </div>
                 <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-54')" title="Remove pick">✕</button>
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-4-5')" title="Remove pick">✕</button>
                 </div>
               </div>
             
@@ -9516,7 +9459,7 @@
                   <button type="button" class="sharecode-btn" onclick="copySharecode('167 271 490', this)"><span>167 271 490</span><span class="copy-hint">COPY</span></button>
                 </div>
                 <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-55')" title="Remove pick">✕</button>
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-4-6')" title="Remove pick">✕</button>
                 </div>
               </div>
             
@@ -9533,45 +9476,181 @@
                   <button type="button" class="sharecode-btn" onclick="copySharecode('828 740 725', this)"><span>828 740 725</span><span class="copy-hint">COPY</span></button>
                 </div>
                 <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-56')" title="Remove pick">✕</button>
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-4-7')" title="Remove pick">✕</button>
                 </div>
               </div>
             
               <div class="sp-grid-row">
                 <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
                   
-                  <span class="car-title">2005 Subaru IMPREZA WRX STI '05</span>
+                  <span class="car-title">2011 Subaru WRX STI</span>
                   
                   
                 </div>
                 <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
                 <div><span class="tag-pill disc-rally">Rally</span></div>
                 <div>
-                  <button type="button" class="sharecode-btn" onclick="copySharecode('493 159 623', this)"><span>493 159 623</span><span class="copy-hint">COPY</span></button>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('534 765 230', this)"><span>534 765 230</span><span class="copy-hint">COPY</span></button>
                 </div>
                 <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435191-435')" title="Remove pick">✕</button>
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-4-8')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  <span class="sp-fav-star" title="Favorite in Tune Catalog">★</span>
+                  <span class="car-title">1984 Honda City E II</span>
+                  <span class="badge-fav">FAV</span>
+                  <span class="badge-meta">META</span>
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('154 803 384', this)"><span>154 803 384</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-ev-1798206610401-0')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">1995 Mitsubishi #269 Attacking the Clock Racing Minicab Time Attack</span>
+                  
+                  <span class="badge-meta">META</span>
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('151 266 929', this)"><span>151 266 929</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-ev-1798206610401-1')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">2017 Mazda MX-5 Cup</span>
+                  
+                  
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('132 021 153', this)"><span>132 021 153</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-ev-1798206610401-2')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">1991 Nissan Figaro</span>
+                  
+                  
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('213 803 771', this)"><span>213 803 771</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-ev-1798206610401-3')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">1995 Nissan NISMO GT-R LM</span>
+                  
+                  
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('275 423 500', this)"><span>275 423 500</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-ev-1798206610401-4')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">2005 Toyota Crown Super Deluxe Taxi</span>
+                  
+                  
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('111 905 685', this)"><span>111 905 685</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-ev-1798206610401-5')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">2022 Toyota GR86</span>
+                  
+                  
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('120 911 831', this)"><span>120 911 831</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-ev-1798206610401-6')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">1991 Toyota Sera</span>
+                  
+                  
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('491 963 899', this)"><span>491 963 899</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-ev-1798206610402-7')" title="Remove pick">✕</button>
                 </div>
               </div>
             
         </div>
       </div>
     
-      <div class="event-section " id="ev-grp-6" draggable="true" data-ev-season="Season 8-2 Autumn" data-ev-name="PR-Drift" ondragstart="handleEventDragStart(event)" ondragover="handleEventDragOver(event)" ondragleave="handleEventDragLeave(event)" ondrop="handleEventDrop(event)" ondragend="handleEventDragEnd(event)">
-        <div class="event-section-header" onclick="document.getElementById('ev-grp-6').classList.toggle('collapsed')">
+      <div class="event-section " id="ev-grp-5" draggable="true" data-ev-season="Season 8-4 Spring" data-ev-name="PR-Drift" ondragstart="handleEventDragStart(event)" ondragover="handleEventDragOver(event)" ondragleave="handleEventDragLeave(event)" ondrop="handleEventDrop(event)" ondragend="handleEventDragEnd(event)">
+        <div class="event-section-header" onclick="document.getElementById('ev-grp-5').classList.toggle('collapsed')">
           <div class="event-title-wrap">
             <span class="event-drag-handle" title="Drag to reorder event" onclick="event.stopPropagation()">⋮⋮</span>
             <span class="event-chevron">▼</span>
             <div>
-              <div class="event-season-tag">Season 8-2 Autumn</div>
+              <div class="event-season-tag">Season 8-4 Spring</div>
               <div class="event-name">PR-Drift</div>
             </div>
           </div>
           <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;" onclick="event.stopPropagation()">
-            <span class="event-restriction">Subaru</span>
+            <span class="event-restriction">Country: Japan</span>
             <span class="tag-pill disc-drift">Drift</span>
-            <button type="button" class="btn btn-sm" onclick="openEditEventModal('Season 8-2 Autumn', 'PR-Drift')" title="Edit event name, restriction, discipline or re-run Tuning Finder">Edit Event</button>
-            <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteEventGroup('Season 8-2 Autumn', 'PR-Drift')" title="Delete entire event">✕</button>
+            <button type="button" class="btn btn-sm" onclick="openEditEventModal('Season 8-4 Spring', 'PR-Drift')" title="Edit event name, restriction, discipline or re-run Tuning Finder">Edit Event</button>
+            <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteEventGroup('Season 8-4 Spring', 'PR-Drift')" title="Delete entire event">✕</button>
           </div>
         </div>
         <div class="event-body">
@@ -9596,7 +9675,87 @@
                   <button type="button" class="sharecode-btn" onclick="copySharecode('163 004 846', this)"><span>163 004 846</span><span class="copy-hint">COPY</span></button>
                 </div>
                 <div style="text-align:right;">
-                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1797711435188-57')" title="Remove pick">✕</button>
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-5-0')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">2005 Toyota Crown Super Deluxe Taxi</span>
+                  
+                  <span class="badge-tuner">Awes0me Beau</span>
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-drift">Drift</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('729 290 083', this)"><span>729 290 083</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-5-1')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">1985 Toyota Sprinter Trueno GT Apex</span>
+                  
+                  <span class="badge-tuner">Awes0me Beau</span>
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-drift">Drift</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('135 462 822', this)"><span>135 462 822</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-5-2')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+        </div>
+      </div>
+    
+      <div class="event-section " id="ev-grp-6" draggable="true" data-ev-season="Season 8-4 Spring" data-ev-name="PR-Drift-2" ondragstart="handleEventDragStart(event)" ondragover="handleEventDragOver(event)" ondragleave="handleEventDragLeave(event)" ondrop="handleEventDrop(event)" ondragend="handleEventDragEnd(event)">
+        <div class="event-section-header" onclick="document.getElementById('ev-grp-6').classList.toggle('collapsed')">
+          <div class="event-title-wrap">
+            <span class="event-drag-handle" title="Drag to reorder event" onclick="event.stopPropagation()">⋮⋮</span>
+            <span class="event-chevron">▼</span>
+            <div>
+              <div class="event-season-tag">Season 8-4 Spring</div>
+              <div class="event-name">PR-Drift-2</div>
+            </div>
+          </div>
+          <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;" onclick="event.stopPropagation()">
+            <span class="event-restriction">Mazda</span>
+            <span class="tag-pill disc-drift">Drift</span>
+            <button type="button" class="btn btn-sm" onclick="openEditEventModal('Season 8-4 Spring', 'PR-Drift-2')" title="Edit event name, restriction, discipline or re-run Tuning Finder">Edit Event</button>
+            <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteEventGroup('Season 8-4 Spring', 'PR-Drift-2')" title="Delete entire event">✕</button>
+          </div>
+        </div>
+        <div class="event-body">
+          <div class="sp-grid-header">
+            <div>Eligible Car</div>
+            <div>Class / PI</div>
+            <div>Discipline</div>
+            <div>Sharecode</div>
+            <div style="text-align:right;">Action</div>
+          </div>
+          
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">2022 Mazda MX-5 Miata RF</span>
+                  
+                  <span class="badge-tuner">Kenpai TDG</span>
+                </div>
+                <div><span class="pi-badge pi-S1"><span class="pi-letter">S1</span><span class="pi-num">800</span></span></div>
+                <div><span class="tag-pill disc-drift">Drift</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('325 774 084', this)"><span>325 774 084</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-gen-1798206577276-6-0')" title="Remove pick">✕</button>
                 </div>
               </div>
             
@@ -9629,7 +9788,7 @@
   <div class="modal">
     <h2 id="tuningModalTitle">Edit Tune</h2>
     <form id="tuningForm" onsubmit="saveTuningForm(event)">
-      <input type="hidden" id="editTuningId" value="t-imp-1797711435183-95">
+      <input type="hidden" id="editTuningId" value="t-imp-1798206304037-165">
       <div class="form-grid">
         <div class="form-group">
           <label>Year</label>
@@ -9861,10 +10020,542 @@
         <div></div>
       </div>
 
-      <div id="genEventRowsContainer"></div>
+      <div id="genEventRowsContainer"><div class="gen-event-row" draggable="true">
+      <div class="drag-handle" title="Drag to reorder event">⋮⋮</div>
+      <div>
+        <input type="text" class="gen-ev-name" autocomplete="off" data-ac="event" value="1-Weekly Car" placeholder="Event Name" oninput="onGenEventNameChange(this)">
+      </div>
+      <div class="gen-input-slot">
+        <input type="text" class="gen-ev-weekly-input" autocomplete="off" data-ac="car" value="" placeholder="Type to search car or manual name (e.g. Sunshine S)..." oninput="updateGeneratorPreview()">
+      </div>
+      <div>
+        
+      <div class="pi-multi-box">
+        <button type="button" class="pi-multi-btn" onclick="toggleGenPiMenu(this, event)">
+          <span class="pi-multi-label">Any PI</span>
+          <span style="font-size:0.65rem; opacity:0.75;">▾</span>
+        </button>
+        <div class="pi-multi-menu" onclick="event.stopPropagation()">
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="D" onchange="onGenPiCheckboxChange(this)">
+              <span>D</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="C" onchange="onGenPiCheckboxChange(this)">
+              <span>C</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="B" onchange="onGenPiCheckboxChange(this)">
+              <span>B</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="A" onchange="onGenPiCheckboxChange(this)">
+              <span>A</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="S1" onchange="onGenPiCheckboxChange(this)">
+              <span>S1</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="S2" onchange="onGenPiCheckboxChange(this)">
+              <span>S2</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="R" onchange="onGenPiCheckboxChange(this)">
+              <span>R</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="X" onchange="onGenPiCheckboxChange(this)">
+              <span>X</span>
+            </label>
+          
+        </div>
+      </div>
+    
+      </div>
+      <div>
+        <select class="gen-ev-disc" onchange="updateGeneratorPreview()">
+          <option value="" selected="">— No Disc. —</option><option value="Road Race">Road Race</option><option value="Rally">Rally</option><option value="Cross-Country">Cross-Country</option><option value="Drift">Drift</option><option value="Drag">Drag</option><option value="Road / Stunts">Road / Stunts</option>
+        </select>
+      </div>
+      <div>
+        <label class="gen-filter-toggle" title="Only include tunes matching this Event Discipline">
+          <input type="checkbox" class="gen-ev-strict" onchange="updateGeneratorPreview()">
+          <span>Filter</span>
+        </label>
+      </div>
+      <div class="gen-match-pill" title="No tune in catalog: will be added as &quot;no Tuning&quot;">1</div>
+      <div>
+        <button type="button" class="btn btn-sm btn-danger" onclick="this.closest('.gen-event-row').remove(); updateGeneratorPreview();">✕</button>
+      </div>
+    </div><div class="gen-event-row" draggable="true">
+      <div class="drag-handle" title="Drag to reorder event">⋮⋮</div>
+      <div>
+        <input type="text" class="gen-ev-name" autocomplete="off" data-ac="event" value="2-The Trial" placeholder="Event Name" oninput="onGenEventNameChange(this)">
+      </div>
+      <div class="gen-input-slot">
+        <input type="text" class="gen-ev-rest" autocomplete="off" data-ac="restriction" value="" placeholder="e.g. Sports Utility Heroes, Porsche, 1990s..." oninput="updateGeneratorPreview()">
+      </div>
+      <div>
+        
+      <div class="pi-multi-box">
+        <button type="button" class="pi-multi-btn" onclick="toggleGenPiMenu(this, event)">
+          <span class="pi-multi-label">B</span>
+          <span style="font-size:0.65rem; opacity:0.75;">▾</span>
+        </button>
+        <div class="pi-multi-menu" onclick="event.stopPropagation()">
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="D" onchange="onGenPiCheckboxChange(this)">
+              <span>D</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="C" onchange="onGenPiCheckboxChange(this)">
+              <span>C</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="B" onchange="onGenPiCheckboxChange(this)">
+              <span>B</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="A" checked="" onchange="onGenPiCheckboxChange(this)">
+              <span>A</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="S1" onchange="onGenPiCheckboxChange(this)">
+              <span>S1</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="S2" onchange="onGenPiCheckboxChange(this)">
+              <span>S2</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="R" onchange="onGenPiCheckboxChange(this)">
+              <span>R</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="X" onchange="onGenPiCheckboxChange(this)">
+              <span>X</span>
+            </label>
+          
+        </div>
+      </div>
+    
+      </div>
+      <div>
+        <select class="gen-ev-disc" onchange="updateGeneratorPreview()">
+          <option value="" selected="">— No Disc. —</option><option value="Road Race">Road Race</option><option value="Rally">Rally</option><option value="Cross-Country">Cross-Country</option><option value="Drift">Drift</option><option value="Drag">Drag</option><option value="Road / Stunts">Road / Stunts</option>
+        </select>
+      </div>
+      <div>
+        <label class="gen-filter-toggle" title="Only include tunes matching this Event Discipline">
+          <input type="checkbox" class="gen-ev-strict" onchange="updateGeneratorPreview()">
+          <span>Filter</span>
+        </label>
+      </div>
+      <div class="gen-match-pill" title="">3</div>
+      <div>
+        <button type="button" class="btn btn-sm btn-danger" onclick="this.closest('.gen-event-row').remove(); updateGeneratorPreview();">✕</button>
+      </div>
+    </div><div class="gen-event-row" draggable="true">
+      <div class="drag-handle" title="Drag to reorder event">⋮⋮</div>
+      <div>
+        <input type="text" class="gen-ev-name" autocomplete="off" data-ac="event" value="3-1-Seasonal Championship" placeholder="Event Name" oninput="onGenEventNameChange(this)">
+      </div>
+      <div class="gen-input-slot">
+        <input type="text" class="gen-ev-rest" autocomplete="off" data-ac="restriction" value="" placeholder="e.g. Sports Utility Heroes, Porsche, 1990s..." oninput="updateGeneratorPreview()">
+      </div>
+      <div>
+        
+      <div class="pi-multi-box">
+        <button type="button" class="pi-multi-btn" onclick="toggleGenPiMenu(this, event)">
+          <span class="pi-multi-label">B</span>
+          <span style="font-size:0.65rem; opacity:0.75;">▾</span>
+        </button>
+        <div class="pi-multi-menu" onclick="event.stopPropagation()">
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="D" onchange="onGenPiCheckboxChange(this)">
+              <span>D</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="C" onchange="onGenPiCheckboxChange(this)">
+              <span>C</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="B" checked="" onchange="onGenPiCheckboxChange(this)">
+              <span>B</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="A" onchange="onGenPiCheckboxChange(this)">
+              <span>A</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="S1" onchange="onGenPiCheckboxChange(this)">
+              <span>S1</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="S2" onchange="onGenPiCheckboxChange(this)">
+              <span>S2</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="R" onchange="onGenPiCheckboxChange(this)">
+              <span>R</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="X" onchange="onGenPiCheckboxChange(this)">
+              <span>X</span>
+            </label>
+          
+        </div>
+      </div>
+    
+      </div>
+      <div>
+        <select class="gen-ev-disc" onchange="updateGeneratorPreview()">
+          <option value="" selected="">— No Disc. —</option><option value="Road Race">Road Race</option><option value="Rally">Rally</option><option value="Cross-Country">Cross-Country</option><option value="Drift">Drift</option><option value="Drag">Drag</option><option value="Road / Stunts">Road / Stunts</option>
+        </select>
+      </div>
+      <div>
+        <label class="gen-filter-toggle" title="Only include tunes matching this Event Discipline">
+          <input type="checkbox" class="gen-ev-strict" onchange="updateGeneratorPreview()">
+          <span>Filter</span>
+        </label>
+      </div>
+      <div class="gen-match-pill" title="">1</div>
+      <div>
+        <button type="button" class="btn btn-sm btn-danger" onclick="this.closest('.gen-event-row').remove(); updateGeneratorPreview();">✕</button>
+      </div>
+    </div><div class="gen-event-row" draggable="true">
+      <div class="drag-handle" title="Drag to reorder event">⋮⋮</div>
+      <div>
+        <input type="text" class="gen-ev-name" autocomplete="off" data-ac="event" value="3-2-Seasonal Championship" placeholder="Event Name" oninput="onGenEventNameChange(this)">
+      </div>
+      <div class="gen-input-slot">
+        <input type="text" class="gen-ev-rest" autocomplete="off" data-ac="restriction" value="" placeholder="e.g. Sports Utility Heroes, Porsche, 1990s..." oninput="updateGeneratorPreview()">
+      </div>
+      <div>
+        
+      <div class="pi-multi-box">
+        <button type="button" class="pi-multi-btn" onclick="toggleGenPiMenu(this, event)">
+          <span class="pi-multi-label">A</span>
+          <span style="font-size:0.65rem; opacity:0.75;">▾</span>
+        </button>
+        <div class="pi-multi-menu" onclick="event.stopPropagation()">
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="D" onchange="onGenPiCheckboxChange(this)">
+              <span>D</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="C" onchange="onGenPiCheckboxChange(this)">
+              <span>C</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="B" onchange="onGenPiCheckboxChange(this)">
+              <span>B</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="A" onchange="onGenPiCheckboxChange(this)">
+              <span>A</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="S1" checked="" onchange="onGenPiCheckboxChange(this)">
+              <span>S1</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="S2" onchange="onGenPiCheckboxChange(this)">
+              <span>S2</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="R" onchange="onGenPiCheckboxChange(this)">
+              <span>R</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="X" onchange="onGenPiCheckboxChange(this)">
+              <span>X</span>
+            </label>
+          
+        </div>
+      </div>
+    
+      </div>
+      <div>
+        <select class="gen-ev-disc" onchange="updateGeneratorPreview()">
+          <option value="" selected="">— No Disc. —</option><option value="Road Race">Road Race</option><option value="Rally">Rally</option><option value="Cross-Country">Cross-Country</option><option value="Drift">Drift</option><option value="Drag">Drag</option><option value="Road / Stunts">Road / Stunts</option>
+        </select>
+      </div>
+      <div>
+        <label class="gen-filter-toggle" title="Only include tunes matching this Event Discipline">
+          <input type="checkbox" class="gen-ev-strict" onchange="updateGeneratorPreview()">
+          <span>Filter</span>
+        </label>
+      </div>
+      <div class="gen-match-pill" title="">2</div>
+      <div>
+        <button type="button" class="btn btn-sm btn-danger" onclick="this.closest('.gen-event-row').remove(); updateGeneratorPreview();">✕</button>
+      </div>
+    </div><div class="gen-event-row" draggable="true">
+      <div class="drag-handle" title="Drag to reorder event">⋮⋮</div>
+      <div>
+        <input type="text" class="gen-ev-name" autocomplete="off" data-ac="event" value="PR" placeholder="Event Name" oninput="onGenEventNameChange(this)">
+      </div>
+      <div class="gen-input-slot">
+        <input type="text" class="gen-ev-rest" autocomplete="off" data-ac="restriction" value="" placeholder="e.g. Sports Utility Heroes, Porsche, 1990s..." oninput="updateGeneratorPreview()">
+      </div>
+      <div>
+        
+      <div class="pi-multi-box">
+        <button type="button" class="pi-multi-btn" onclick="toggleGenPiMenu(this, event)">
+          <span class="pi-multi-label">B</span>
+          <span style="font-size:0.65rem; opacity:0.75;">▾</span>
+        </button>
+        <div class="pi-multi-menu" onclick="event.stopPropagation()">
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="D" onchange="onGenPiCheckboxChange(this)">
+              <span>D</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="C" onchange="onGenPiCheckboxChange(this)">
+              <span>C</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="B" onchange="onGenPiCheckboxChange(this)">
+              <span>B</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="A" onchange="onGenPiCheckboxChange(this)">
+              <span>A</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="S1" onchange="onGenPiCheckboxChange(this)">
+              <span>S1</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="S2" checked="" onchange="onGenPiCheckboxChange(this)">
+              <span>S2</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="R" onchange="onGenPiCheckboxChange(this)">
+              <span>R</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="X" onchange="onGenPiCheckboxChange(this)">
+              <span>X</span>
+            </label>
+          
+        </div>
+      </div>
+    
+      </div>
+      <div>
+        <select class="gen-ev-disc" onchange="updateGeneratorPreview()">
+          <option value="" selected="">— No Disc. —</option><option value="Road Race">Road Race</option><option value="Rally">Rally</option><option value="Cross-Country">Cross-Country</option><option value="Drift">Drift</option><option value="Drag">Drag</option><option value="Road / Stunts">Road / Stunts</option>
+        </select>
+      </div>
+      <div>
+        <label class="gen-filter-toggle" title="Only include tunes matching this Event Discipline">
+          <input type="checkbox" class="gen-ev-strict" onchange="updateGeneratorPreview()">
+          <span>Filter</span>
+        </label>
+      </div>
+      <div class="gen-match-pill" title="">9</div>
+      <div>
+        <button type="button" class="btn btn-sm btn-danger" onclick="this.closest('.gen-event-row').remove(); updateGeneratorPreview();">✕</button>
+      </div>
+    </div><div class="gen-event-row" draggable="true">
+      <div class="drag-handle" title="Drag to reorder event">⋮⋮</div>
+      <div>
+        <input type="text" class="gen-ev-name" autocomplete="off" data-ac="event" value="3-1-Seasonal Championship" placeholder="Event Name" oninput="onGenEventNameChange(this)">
+      </div>
+      <div class="gen-input-slot">
+        <input type="text" class="gen-ev-rest" autocomplete="off" data-ac="restriction" value="" placeholder="e.g. Sports Utility Heroes, Porsche, 1990s..." oninput="updateGeneratorPreview()">
+      </div>
+      <div>
+        
+      <div class="pi-multi-box">
+        <button type="button" class="pi-multi-btn" onclick="toggleGenPiMenu(this, event)">
+          <span class="pi-multi-label">B</span>
+          <span style="font-size:0.65rem; opacity:0.75;">▾</span>
+        </button>
+        <div class="pi-multi-menu" onclick="event.stopPropagation()">
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="D" onchange="onGenPiCheckboxChange(this)">
+              <span>D</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="C" onchange="onGenPiCheckboxChange(this)">
+              <span>C</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="B" onchange="onGenPiCheckboxChange(this)">
+              <span>B</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="A" onchange="onGenPiCheckboxChange(this)">
+              <span>A</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="S1" onchange="onGenPiCheckboxChange(this)">
+              <span>S1</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="S2" onchange="onGenPiCheckboxChange(this)">
+              <span>S2</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="R" onchange="onGenPiCheckboxChange(this)">
+              <span>R</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="X" onchange="onGenPiCheckboxChange(this)">
+              <span>X</span>
+            </label>
+          
+        </div>
+      </div>
+    
+      </div>
+      <div>
+        <select class="gen-ev-disc" onchange="updateGeneratorPreview()">
+          <option value="" selected="">— No Disc. —</option><option value="Road Race">Road Race</option><option value="Rally">Rally</option><option value="Cross-Country">Cross-Country</option><option value="Drift">Drift</option><option value="Drag">Drag</option><option value="Road / Stunts">Road / Stunts</option>
+        </select>
+      </div>
+      <div>
+        <label class="gen-filter-toggle" title="Only include tunes matching this Event Discipline">
+          <input type="checkbox" class="gen-ev-strict" onchange="updateGeneratorPreview()">
+          <span>Filter</span>
+        </label>
+      </div>
+      <div class="gen-match-pill" title="">3</div>
+      <div>
+        <button type="button" class="btn btn-sm btn-danger" onclick="this.closest('.gen-event-row').remove(); updateGeneratorPreview();">✕</button>
+      </div>
+    </div><div class="gen-event-row" draggable="true">
+      <div class="drag-handle" title="Drag to reorder event">⋮⋮</div>
+      <div>
+        <input type="text" class="gen-ev-name" autocomplete="off" data-ac="event" value="3-1-Seasonal Championship" placeholder="Event Name" oninput="onGenEventNameChange(this)">
+      </div>
+      <div class="gen-input-slot">
+        <input type="text" class="gen-ev-rest" autocomplete="off" data-ac="restriction" value="" placeholder="e.g. Sports Utility Heroes, Porsche, 1990s..." oninput="updateGeneratorPreview()">
+      </div>
+      <div>
+        
+      <div class="pi-multi-box">
+        <button type="button" class="pi-multi-btn" onclick="toggleGenPiMenu(this, event)">
+          <span class="pi-multi-label">S1</span>
+          <span style="font-size:0.65rem; opacity:0.75;">▾</span>
+        </button>
+        <div class="pi-multi-menu" onclick="event.stopPropagation()">
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="D" onchange="onGenPiCheckboxChange(this)">
+              <span>D</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="C" onchange="onGenPiCheckboxChange(this)">
+              <span>C</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="B" onchange="onGenPiCheckboxChange(this)">
+              <span>B</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="A" onchange="onGenPiCheckboxChange(this)">
+              <span>A</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="S1" onchange="onGenPiCheckboxChange(this)">
+              <span>S1</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="S2" onchange="onGenPiCheckboxChange(this)">
+              <span>S2</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="R" onchange="onGenPiCheckboxChange(this)">
+              <span>R</span>
+            </label>
+          
+            <label class="pi-multi-opt">
+              <input type="checkbox" value="X" onchange="onGenPiCheckboxChange(this)">
+              <span>X</span>
+            </label>
+          
+        </div>
+      </div>
+    
+      </div>
+      <div>
+        <select class="gen-ev-disc" onchange="updateGeneratorPreview()">
+          <option value="" selected="">— No Disc. —</option><option value="Road Race">Road Race</option><option value="Rally">Rally</option><option value="Cross-Country">Cross-Country</option><option value="Drift">Drift</option><option value="Drag">Drag</option><option value="Road / Stunts">Road / Stunts</option>
+        </select>
+      </div>
+      <div>
+        <label class="gen-filter-toggle" title="Only include tunes matching this Event Discipline">
+          <input type="checkbox" class="gen-ev-strict" onchange="updateGeneratorPreview()">
+          <span>Filter</span>
+        </label>
+      </div>
+      <div class="gen-match-pill" title="">1</div>
+      <div>
+        <button type="button" class="btn btn-sm btn-danger" onclick="this.closest('.gen-event-row').remove(); updateGeneratorPreview();">✕</button>
+      </div>
+    </div></div>
 
       <div class="modal-footer" style="justify-content: space-between; align-items: center;">
-        <div id="genTotalPreview" style="font-size: 0.8rem; font-weight: 700; color: var(--emerald-text);">0 eligible tunes matched</div>
+        <div id="genTotalPreview" style="font-size: 0.8rem; font-weight: 700; color: var(--emerald-text);">20 eligible entries ready</div>
         <div style="display:flex; gap:0.5rem;">
           <button type="button" class="btn" onclick="closeSeasonGeneratorModal()">Cancel</button>
           <button type="submit" class="btn btn-primary" id="genSubmitBtn">Generate Season Picks</button>
@@ -9882,8 +10573,8 @@
       Update event metadata (Name, Restriction, Discipline) or re-pull eligible tunes from your <strong>Tune Catalog</strong> just like in the Season Generator.
     </p>
     <form id="editEventForm" onsubmit="saveEditedEvent(event)">
-      <input type="hidden" id="eeOrigSeason">
-      <input type="hidden" id="eeOrigEvent">
+      <input type="hidden" id="eeOrigSeason" value="Season 8-4 Spring">
+      <input type="hidden" id="eeOrigEvent" value="PR">
       <div class="form-grid">
         <div class="form-group">
           <label>Season</label>
@@ -9933,9 +10624,9 @@
               <input type="checkbox" id="eeRunFinder" onchange="toggleEditEventFinderMode()">
               <span>Re-run Tuning Finder from Catalog</span>
             </label>
-            <span id="eeFinderMatchPill" class="gen-match-pill zero">0 tunes matched</span>
+            <span id="eeFinderMatchPill" class="gen-match-pill">8 tune(s) matched</span>
           </div>
-          <div id="eeFinderOptions" class="hidden" style="margin-top:0.6rem; padding-top:0.6rem; border-top:1px solid var(--border); display:grid; grid-template-columns: 1fr 1fr; gap:0.6rem;">
+          <div id="eeFinderOptions" class="" style="margin-top:0.6rem; padding-top:0.6rem; border-top:1px solid var(--border); display:grid; grid-template-columns: 1fr 1fr; gap:0.6rem;">
             <div class="form-group">
               <label>Update Mode</label>
               <select id="eeFinderMode">
@@ -10029,7 +10720,37 @@
 </div>
 
 <div class="toast" id="toast">XLSX file exported!</div>
-<div class="ac-dropdown" id="globalAcDropdown"></div>
+<div class="ac-dropdown" id="globalAcDropdown" style="left: 474px; top: 929.359px; width: 230px;">
+        <div class="ac-item" data-ac-idx="0">
+          <span>Mazda</span>
+          <span class="ac-item-sub">Make</span>
+        </div>
+      
+        <div class="ac-item" data-ac-idx="1">
+          <span>1991 Mazda #55 Mazda 787B</span>
+          <span class="ac-item-sub">★ Car</span>
+        </div>
+      
+        <div class="ac-item" data-ac-idx="2">
+          <span>2008 Mazda Furai</span>
+          <span class="ac-item-sub">★ Car</span>
+        </div>
+      
+        <div class="ac-item" data-ac-idx="3">
+          <span>1994 Mazda MX-5 Miata Forza Edition</span>
+          <span class="ac-item-sub">Car</span>
+        </div>
+      
+        <div class="ac-item" data-ac-idx="4">
+          <span>2017 Mazda MX-5 Cup</span>
+          <span class="ac-item-sub">Car</span>
+        </div>
+      
+        <div class="ac-item" data-ac-idx="5">
+          <span>2022 Mazda MX-5 Miata RF</span>
+          <span class="ac-item-sub">Car</span>
+        </div>
+      </div>
 
 <script id="embedded-data" type="application/json">
 {
@@ -12904,11 +13625,454 @@
       "tires": "",
       "country": "Germany",
       "favorite": false,
-      "seasonUsed": false,
+      "seasonUsed": true,
       "notes": ""
+    },
+    {
+      "id": "t-imp-1798206304036-106",
+      "category": "Modern Sports Cars",
+      "year": 2022,
+      "make": "Mazda",
+      "model": "MX-5 Miata RF",
+      "piClass": "S1",
+      "piValue": 800,
+      "sharecode": "325 774 084",
+      "sharecode2": "",
+      "discipline": "Drift",
+      "tires": "",
+      "country": "Japan",
+      "favorite": false,
+      "seasonUsed": true,
+      "notes": "Kenpai TDG"
+    },
+    {
+      "id": "t-imp-1798206304037-158",
+      "category": "Retro Sports Cars",
+      "year": 1985,
+      "make": "Toyota",
+      "model": "Sprinter Trueno GT Apex",
+      "piClass": "B",
+      "piValue": 600,
+      "sharecode": "135 462 822",
+      "sharecode2": "",
+      "discipline": "Drift",
+      "tires": "",
+      "country": "Japan",
+      "favorite": false,
+      "seasonUsed": true,
+      "notes": "Awes0me Beau"
+    },
+    {
+      "id": "t-imp-1798206304037-165",
+      "category": "Retro Super Saloons",
+      "year": 2005,
+      "make": "Toyota",
+      "model": "Crown Super Deluxe Taxi",
+      "piClass": "B",
+      "piValue": 600,
+      "sharecode": "729 290 083",
+      "sharecode2": "",
+      "discipline": "Drift",
+      "tires": "",
+      "country": "Japan",
+      "favorite": false,
+      "seasonUsed": true,
+      "notes": "Awes0me Beau"
     }
   ],
   "seasonalPicks": [
+    {
+      "id": "sp-gen-1798206577275-0-0",
+      "season": "Season 8-4 Spring",
+      "event": "1-Weekly Car",
+      "restriction": "",
+      "year": 2019,
+      "make": "Porsche",
+      "model": "911 Carrera S",
+      "piClass": "S1",
+      "piValue": 800,
+      "piRaw": "S1 800",
+      "sharecode": "181 387 754",
+      "tag": ""
+    },
+    {
+      "id": "sp-gen-1798206577275-1-0",
+      "season": "Season 8-4 Spring",
+      "event": "2-The Trial",
+      "restriction": "Toyota",
+      "year": 2005,
+      "make": "Toyota",
+      "model": "Crown Super Deluxe Taxi",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "111 905 685",
+      "tag": ""
+    },
+    {
+      "id": "sp-gen-1798206577275-1-1",
+      "season": "Season 8-4 Spring",
+      "event": "2-The Trial",
+      "restriction": "Toyota",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "GR86",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "120 911 831",
+      "tag": ""
+    },
+    {
+      "id": "sp-gen-1798206577275-1-2",
+      "season": "Season 8-4 Spring",
+      "event": "2-The Trial",
+      "restriction": "Toyota",
+      "year": 1991,
+      "make": "Toyota",
+      "model": "Sera",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "491 963 899",
+      "tag": ""
+    },
+    {
+      "id": "sp-gen-1798206577275-2-0",
+      "season": "Season 8-4 Spring",
+      "event": "3-1-Seasonal Championship",
+      "restriction": "Pickups & 4x4's",
+      "year": 2020,
+      "make": "Chevrolet",
+      "model": "Silverado LT Trail Boss",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "121 751 684",
+      "tag": "meta"
+    },
+    {
+      "id": "sp-gen-1798206577276-3-0",
+      "season": "Season 8-4 Spring",
+      "event": "3-2-Seasonal Championship",
+      "restriction": "BMW",
+      "year": 2002,
+      "make": "BMW",
+      "model": "2002 Turbo",
+      "piClass": "A",
+      "piValue": 700,
+      "piRaw": "A 700",
+      "sharecode": "179 148 226",
+      "tag": ""
+    },
+    {
+      "id": "sp-gen-1798206577276-3-1",
+      "season": "Season 8-4 Spring",
+      "event": "3-2-Seasonal Championship",
+      "restriction": "BMW",
+      "year": 2020,
+      "make": "BMW",
+      "model": "M2 Competition Coupé",
+      "piClass": "A",
+      "piValue": 700,
+      "piRaw": "A 700",
+      "sharecode": "113 935 987",
+      "tag": ""
+    },
+    {
+      "id": "sp-gen-1798206577276-4-0",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 1974,
+      "make": "Honda",
+      "model": "Civic RS",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "823 414 946",
+      "tag": "meta"
+    },
+    {
+      "id": "sp-gen-1798206577276-4-1",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 1995,
+      "make": "Mitsubishi",
+      "model": "Lancer Evolution III GSR",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "117 040 201",
+      "tag": ""
+    },
+    {
+      "id": "sp-gen-1798206577276-4-2",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 2008,
+      "make": "Mitsubishi",
+      "model": "Lancer Evolution X GSR",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "190 703 141",
+      "tag": ""
+    },
+    {
+      "id": "sp-gen-1798206577276-4-3",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 2013,
+      "make": "Subaru",
+      "model": "BRZ",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "767 029 741",
+      "tag": ""
+    },
+    {
+      "id": "sp-gen-1798206577276-4-4",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 2004,
+      "make": "Subaru",
+      "model": "IMPREZA WRX STI",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "114 594 579",
+      "tag": ""
+    },
+    {
+      "id": "sp-gen-1798206577276-4-5",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 2005,
+      "make": "Subaru",
+      "model": "IMPREZA WRX STI",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "493 159 623",
+      "tag": ""
+    },
+    {
+      "id": "sp-gen-1798206577276-4-6",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 2019,
+      "make": "Subaru",
+      "model": "STI S209",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "167 271 490",
+      "tag": ""
+    },
+    {
+      "id": "sp-gen-1798206577276-4-7",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 1994,
+      "make": "Subaru",
+      "model": "Vivio RX-R",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "828 740 725",
+      "tag": ""
+    },
+    {
+      "id": "sp-gen-1798206577276-4-8",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 2011,
+      "make": "Subaru",
+      "model": "WRX STI",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "534 765 230",
+      "tag": ""
+    },
+    {
+      "id": "sp-ev-1798206610401-0",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 1984,
+      "make": "Honda",
+      "model": "City E II",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "154 803 384",
+      "tag": "meta"
+    },
+    {
+      "id": "sp-ev-1798206610401-1",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 1995,
+      "make": "Mitsubishi",
+      "model": "#269 Attacking the Clock Racing Minicab Time Attack",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "151 266 929",
+      "tag": "meta"
+    },
+    {
+      "id": "sp-ev-1798206610401-2",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 2017,
+      "make": "Mazda",
+      "model": "MX-5 Cup",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "132 021 153",
+      "tag": ""
+    },
+    {
+      "id": "sp-ev-1798206610401-3",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 1991,
+      "make": "Nissan",
+      "model": "Figaro",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "213 803 771",
+      "tag": ""
+    },
+    {
+      "id": "sp-ev-1798206610401-4",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 1995,
+      "make": "Nissan",
+      "model": "NISMO GT-R LM",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "275 423 500",
+      "tag": ""
+    },
+    {
+      "id": "sp-ev-1798206610401-5",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 2005,
+      "make": "Toyota",
+      "model": "Crown Super Deluxe Taxi",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "111 905 685",
+      "tag": ""
+    },
+    {
+      "id": "sp-ev-1798206610401-6",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "GR86",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "120 911 831",
+      "tag": ""
+    },
+    {
+      "id": "sp-ev-1798206610402-7",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "Country: Japan",
+      "year": 1991,
+      "make": "Toyota",
+      "model": "Sera",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "491 963 899",
+      "tag": ""
+    },
+    {
+      "id": "sp-gen-1798206577276-5-0",
+      "season": "Season 8-4 Spring",
+      "event": "PR-Drift",
+      "restriction": "Country: Japan",
+      "year": 2022,
+      "make": "Subaru",
+      "model": "BRZ '22",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "163 004 846",
+      "tag": "OnesideAtom5011"
+    },
+    {
+      "id": "sp-gen-1798206577276-5-1",
+      "season": "Season 8-4 Spring",
+      "event": "PR-Drift",
+      "restriction": "Country: Japan",
+      "year": 2005,
+      "make": "Toyota",
+      "model": "Crown Super Deluxe Taxi",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "729 290 083",
+      "tag": "Awes0me Beau"
+    },
+    {
+      "id": "sp-gen-1798206577276-5-2",
+      "season": "Season 8-4 Spring",
+      "event": "PR-Drift",
+      "restriction": "Country: Japan",
+      "year": 1985,
+      "make": "Toyota",
+      "model": "Sprinter Trueno GT Apex",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "135 462 822",
+      "tag": "Awes0me Beau"
+    },
+    {
+      "id": "sp-gen-1798206577276-6-0",
+      "season": "Season 8-4 Spring",
+      "event": "PR-Drift-2",
+      "restriction": "Mazda",
+      "year": 2022,
+      "make": "Mazda",
+      "model": "MX-5 Miata RF",
+      "piClass": "S1",
+      "piValue": 800,
+      "piRaw": "S1 800",
+      "sharecode": "325 774 084",
+      "tag": "Kenpai TDG"
+    },
     {
       "id": "sp-imp-1797711435188-0",
       "season": "Season 8-3 Winter",
@@ -13200,8 +14364,8 @@
       "piClass": "B",
       "piValue": 600,
       "piRaw": "B 600",
-      "sharecode": "111 905 685",
-      "tag": ""
+      "sharecode": "729 290 083",
+      "tag": "Awes0me Beau"
     },
     {
       "id": "sp-imp-1797711435188-21",
@@ -19757,6 +20921,7 @@
     }
   ],
   "seasonOrder": [
+    "Season 8-4 Spring",
     "Season 8-3 Winter",
     "Season 8-2 Autumn",
     "Season 8-1 Summer",
@@ -19784,7 +20949,7 @@
     "Season 2-3 Winter",
     "Season 2-2 Autumn"
   ],
-  "lastUpdated": 1797787955360,
+  "lastUpdated": 1798206643730,
   "customRestrictions": {
     "Total Muscle": [
       "Classic Muscle",
@@ -20163,7 +21328,13 @@
     "Season 2-3 Winter|||2-The Trial": "Road Race",
     "Season 2-3 Winter|||3-1-Seasonal Championship": "Rally",
     "Season 2-3 Winter|||3-2-Seasonal Championship": "Road Race",
-    "Season 2-3 Winter|||PR": "Road Race"
+    "Season 2-3 Winter|||PR": "Road Race",
+    "Season 8-4 Spring|||2-The Trial": "Road Race",
+    "Season 8-4 Spring|||3-1-Seasonal Championship": "Cross-Country",
+    "Season 8-4 Spring|||3-2-Seasonal Championship": "Road Race",
+    "Season 8-4 Spring|||PR-Drift": "Drift",
+    "Season 8-4 Spring|||PR-Drift-2": "Drift",
+    "Season 8-4 Spring|||PR": "Road Race"
   }
 }
 </script>
