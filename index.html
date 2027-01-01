@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- FH6 Tuning & Seasonal Hub – built by TiKay21 – fan-made, not affiliated with Microsoft / Playground Games -->
-<html lang="en" style="--header-offset: 48px;"><head>
+<html lang="en" style="--header-offset: 86.52083587646484px;"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FH6 Tuning &amp; Seasonal Hub</title>
@@ -1645,10 +1645,10 @@
 
     <div class="nav-tabs">
       <button class="nav-tab active" data-tab="tunings" onclick="switchTab('tunings')">
-        Tune Catalog <span class="tab-count" id="navTuningCount">173</span>
+        Tune Catalog <span class="tab-count" id="navTuningCount">175</span>
       </button>
       <button class="nav-tab" data-tab="seasonal" onclick="switchTab('seasonal')">
-        Season Pick List <span class="tab-count" id="navSeasonalCount">534</span>
+        Season Pick List <span class="tab-count" id="navSeasonalCount">539</span>
       </button>
       <button class="nav-tab" data-tab="coverage" onclick="switchTab('coverage')">
         Coverage Matrix
@@ -1681,28 +1681,28 @@
         <div class="kpi-label">Saved Tunes</div>
         <div class="kpi-sub" id="kpiMakesCount">49 Manufacturers</div>
       </div>
-      <div class="kpi-value" id="kpiTotalTunings">173</div>
+      <div class="kpi-value" id="kpiTotalTunings">175</div>
     </div>
     <div class="kpi-card">
       <div>
         <div class="kpi-label">Filtered Matches</div>
         <div class="kpi-sub">Shown below</div>
       </div>
-      <div class="kpi-value" id="kpiFilteredTunings">173</div>
+      <div class="kpi-value" id="kpiFilteredTunings">175</div>
     </div>
     <div class="kpi-card">
       <div>
         <div class="kpi-label">Used in Season Picks</div>
         <div class="kpi-sub">Auto-synced</div>
       </div>
-      <div class="kpi-value" id="kpiSeasonUsed">143</div>
+      <div class="kpi-value" id="kpiSeasonUsed">144</div>
     </div>
     <div class="kpi-card">
       <div>
         <div class="kpi-label">Season Pick Entries</div>
         <div class="kpi-sub" id="kpiSeasonCount">Across 29 Seasons</div>
       </div>
-      <div class="kpi-value" id="kpiSeasonalEntries">534</div>
+      <div class="kpi-value" id="kpiSeasonalEntries">539</div>
     </div>
   </div>
 
@@ -4690,7 +4690,8 @@ Season 7-4 Spring — 3-3-Seasonal Championship
 Season 7-1 Summer — 1-Weekly Car
 Season 7-1 Summer — 2-The Trial
 Season 6-4 Spring — 2-The Trial
-Season 3-1 Summer — 3-1-Seasonal Championship" onclick="event.stopPropagation(); jumpToSeasonPickForTune('t-imp-1798230347023-63')">✓</button>
+Season 3-1 Summer — 3-1-Seasonal Championship
+Season 8-4 Spring — PR" onclick="event.stopPropagation(); jumpToSeasonPickForTune('t-imp-1798230347023-63')">✓</button>
           </td>
           <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-meta">META</span></div></td>
           <td style="text-align:right;">
@@ -7370,6 +7371,46 @@ Season 2-2 Autumn — PR" onclick="event.stopPropagation(); jumpToSeasonPickForT
         <tr class="open-tune-row">
           <td>
             <div style="display:flex; align-items:center; gap:0.35rem;">
+              <button type="button" class="fav-star-btn " onclick="toggleTuneFavorite('t-imp-1798818782510-128')" title="Mark as Favorite">☆</button>
+              <span class="cell-muted">Modern Supercars</span>
+            </div>
+          </td>
+          <td class="cell-muted">2012</td>
+          <td class="cell-text">Nissan</td>
+          <td>
+            <div class="car-title">GT-R Black Edition (R35)</div>
+          </td>
+          <td><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></td>
+          <td><span class="tag-pill disc-road">Road Race</span></td>
+          <td class="cell-muted">Japan</td>
+          <td>
+            <div class="code-stack">
+              <button type="button" class="sharecode-btn" onclick="copySharecode('920 171 689', this)"><span>920 171 689</span><span class="copy-hint">COPY</span></button>
+              
+            </div>
+          </td>
+          <td style="text-align:center;">
+            <button type="button" class="season-status-pill active" style="cursor:pointer;" title="Used in:
+Season 9-1 Summer — 2-The Trial" onclick="event.stopPropagation(); jumpToSeasonPickForTune('t-imp-1798818782510-128')">✓</button>
+          </td>
+          <td class="m-cell-notes"><div style="display:flex; flex-wrap:wrap; gap:0.25rem; align-items:center;"><span class="badge-tuner">strong</span></div></td>
+          <td style="text-align:right;">
+            <div class="row-menu-wrap">
+              <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1798818782510-128', event)" title="Actions">•••</button>
+              <div class="row-dropdown " onclick="event.stopPropagation()">
+                <button type="button" class="row-dd-item" onclick="toggleTuneFavorite('t-imp-1798818782510-128')">★ Mark Favorite</button>
+                <button type="button" class="row-dd-item" onclick="openTuningModal('t-imp-1798818782510-128')">Edit Tune</button>
+                <button type="button" class="row-dd-item" onclick="quickAddTuneToSeasonal('t-imp-1798818782510-128')">+ Season Pick</button>
+                <div class="row-dd-sep"></div>
+                <button type="button" class="row-dd-item danger" onclick="requestDeleteTuning('t-imp-1798818782510-128')">Delete Tune</button>
+              </div>
+            </div>
+          </td>
+        </tr>
+      
+        <tr class="open-tune-row">
+          <td>
+            <div style="display:flex; align-items:center; gap:0.35rem;">
               <button type="button" class="fav-star-btn " onclick="toggleTuneFavorite('t-imp-1798230347025-126')" title="Mark as Favorite">☆</button>
               <span class="cell-muted">Extreme Track Toys</span>
             </div>
@@ -7442,6 +7483,45 @@ Season 4-4 Spring — 4-PR - Drift" onclick="event.stopPropagation(); jumpToSeas
                 <button type="button" class="row-dd-item" onclick="quickAddTuneToSeasonal('t-imp-1798230347026-127')">+ Season Pick</button>
                 <div class="row-dd-sep"></div>
                 <button type="button" class="row-dd-item danger" onclick="requestDeleteTuning('t-imp-1798230347026-127')">Delete Tune</button>
+              </div>
+            </div>
+          </td>
+        </tr>
+      
+        <tr class="open-tune-row">
+          <td>
+            <div style="display:flex; align-items:center; gap:0.35rem;">
+              <button type="button" class="fav-star-btn " onclick="toggleTuneFavorite('t-imp-1798818782510-130')" title="Mark as Favorite">☆</button>
+              <span class="cell-muted">Track Toys</span>
+            </div>
+          </td>
+          <td class="cell-muted">2020</td>
+          <td class="cell-text">Nissan</td>
+          <td>
+            <div class="car-title">GT-R NISMO (R35)</div>
+          </td>
+          <td><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></td>
+          <td><span class="tag-pill disc-road">Road Race</span></td>
+          <td class="cell-muted">Japan</td>
+          <td>
+            <div class="code-stack">
+              <button type="button" class="sharecode-btn" onclick="copySharecode('306 841 542', this)"><span>306 841 542</span><span class="copy-hint">COPY</span></button>
+              
+            </div>
+          </td>
+          <td style="text-align:center;">
+            <span class="season-status-pill">—</span>
+          </td>
+          <td class="m-cell-notes"><span class="cell-muted">—</span></td>
+          <td style="text-align:right;">
+            <div class="row-menu-wrap">
+              <button type="button" class="row-dots-btn " onclick="toggleRowMenu('t-imp-1798818782510-130', event)" title="Actions">•••</button>
+              <div class="row-dropdown " onclick="event.stopPropagation()">
+                <button type="button" class="row-dd-item" onclick="toggleTuneFavorite('t-imp-1798818782510-130')">★ Mark Favorite</button>
+                <button type="button" class="row-dd-item" onclick="openTuningModal('t-imp-1798818782510-130')">Edit Tune</button>
+                <button type="button" class="row-dd-item" onclick="quickAddTuneToSeasonal('t-imp-1798818782510-130')">+ Season Pick</button>
+                <div class="row-dd-sep"></div>
+                <button type="button" class="row-dd-item danger" onclick="requestDeleteTuning('t-imp-1798818782510-130')">Delete Tune</button>
               </div>
             </div>
           </td>
@@ -9130,7 +9210,8 @@ Season 3-3 Winter — 4-PR" onclick="event.stopPropagation(); jumpToSeasonPickFo
           <td style="text-align:center;">
             <button type="button" class="season-status-pill active" style="cursor:pointer;" title="Used in:
 Season 8-4 Spring — 2-The Trial
-Season 6-4 Spring — 2-The Trial" onclick="event.stopPropagation(); jumpToSeasonPickForTune('t-imp-1798230347028-161')">✓</button>
+Season 6-4 Spring — 2-The Trial
+Season 8-4 Spring — PR" onclick="event.stopPropagation(); jumpToSeasonPickForTune('t-imp-1798230347028-161')">✓</button>
           </td>
           <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td style="text-align:right;">
@@ -9174,7 +9255,8 @@ Season 8-4 Spring — 2-The Trial
 Season 7-1 Summer — 2-The Trial
 Season 7-1 Summer — PR
 Season 6-4 Spring — 2-The Trial
-Season 2-2 Autumn — PR" onclick="event.stopPropagation(); jumpToSeasonPickForTune('t-imp-1798230347027-155')">✓</button>
+Season 2-2 Autumn — PR
+Season 8-4 Spring — PR" onclick="event.stopPropagation(); jumpToSeasonPickForTune('t-imp-1798230347027-155')">✓</button>
           </td>
           <td class="m-cell-notes"><span class="cell-muted">—</span></td>
           <td style="text-align:right;">
@@ -9463,7 +9545,7 @@ Season 5-4 Spring — 3-1-Seasonal Championship" onclick="event.stopPropagation(
         <div id="seasonSidebarList">
       <button class="season-item active" onclick="selectSeason('ALL')">
         <span>All Seasons</span>
-        <span class="tab-count">534</span>
+        <span class="tab-count">539</span>
       </button>
     
       <button class="season-item " draggable="true" data-season-idx="0" data-season-name="Season 9-2 Autumn" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 9-2 Autumn')">
@@ -9479,7 +9561,7 @@ Season 5-4 Spring — 3-1-Seasonal Championship" onclick="event.stopPropagation(
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 9-1 Summer</span>
         </span>
-        <span class="tab-count">13</span>
+        <span class="tab-count">14</span>
       </button>
     
       <button class="season-item " draggable="true" data-season-idx="2" data-season-name="Season 8-4 Spring" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 8-4 Spring')">
@@ -9487,7 +9569,7 @@ Season 5-4 Spring — 3-1-Seasonal Championship" onclick="event.stopPropagation(
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 8-4 Spring</span>
         </span>
-        <span class="tab-count">21</span>
+        <span class="tab-count">24</span>
       </button>
     
       <button class="season-item " draggable="true" data-season-idx="3" data-season-name="Season 8-3 Winter" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 8-3 Winter')">
@@ -9503,7 +9585,7 @@ Season 5-4 Spring — 3-1-Seasonal Championship" onclick="event.stopPropagation(
           <span class="season-drag-grip" title="Drag to reorder season">⋮⋮</span>
           <span style="overflow:hidden; text-overflow:ellipsis;">Season 8-2 Autumn</span>
         </span>
-        <span class="tab-count">26</span>
+        <span class="tab-count">27</span>
       </button>
     
       <button class="season-item " draggable="true" data-season-idx="5" data-season-name="Season 8-1 Summer" ondragstart="handleSeasonDragStart(event)" ondragover="handleSeasonDragOver(event)" ondragleave="handleSeasonDragLeave(event)" ondrop="handleSeasonDrop(event)" ondragend="handleSeasonDragEnd(event)" onclick="selectSeason('Season 8-1 Summer')">
@@ -10181,6 +10263,23 @@ Season 5-4 Spring — 3-1-Seasonal Championship" onclick="event.stopPropagation(
                 </div>
                 <div style="text-align:right;">
                   <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-1798732797561')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">2012 Nissan GT-R Black Edition (R35)</span>
+                  
+                  <span class="badge-tuner">strong</span>
+                </div>
+                <div><span class="pi-badge pi-A"><span class="pi-letter">A</span><span class="pi-num">700</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('920 171 689', this)"><span>920 171 689</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1798818782517-2')" title="Remove pick">✕</button>
                 </div>
               </div>
             
@@ -10918,6 +11017,57 @@ Season 5-4 Spring — 3-1-Seasonal Championship" onclick="event.stopPropagation(
                 </div>
                 <div style="text-align:right;">
                   <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-ev-1798245845045-8')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  <span class="sp-fav-star" title="Favorite in Tune Catalog">★</span>
+                  <span class="car-title">1984 Honda City E II</span>
+                  <span class="badge-fav">FAV</span>
+                  <span class="badge-meta">META</span>
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('154 803 384', this)"><span>154 803 384</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1798818782517-19')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">2022 Toyota GR86</span>
+                  
+                  
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('120 911 831', this)"><span>120 911 831</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1798818782517-20')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">1991 Toyota Sera</span>
+                  
+                  
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="tag-pill disc-road">Road Race</span></div>
+                <div>
+                  <button type="button" class="sharecode-btn" onclick="copySharecode('491 963 899', this)"><span>491 963 899</span><span class="copy-hint">COPY</span></button>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1798818782517-21')" title="Remove pick">✕</button>
                 </div>
               </div>
             
@@ -12521,6 +12671,23 @@ Season 5-4 Spring — 3-1-Seasonal Championship" onclick="event.stopPropagation(
                 </div>
                 <div style="text-align:right;">
                   <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1798230347030-86')" title="Remove pick">✕</button>
+                </div>
+              </div>
+            
+              <div class="sp-grid-row">
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  
+                  <span class="car-title">BRZ '22</span>
+                  
+                  
+                </div>
+                <div><span class="pi-badge pi-B"><span class="pi-letter">B</span><span class="pi-num">600</span></span></div>
+                <div><span class="cell-muted">—</span></div>
+                <div>
+                  <span class="cell-muted">no Tuning</span>
+                </div>
+                <div style="text-align:right;">
+                  <button type="button" class="btn btn-sm btn-danger" onclick="requestDeleteSeasonalPick('sp-imp-1798818782517-56')" title="Remove pick">✕</button>
                 </div>
               </div>
             
@@ -24746,9 +24913,9 @@ Season 5-4 Spring — 3-1-Seasonal Championship" onclick="event.stopPropagation(
 <!-- MODAL: ADD / EDIT TUNE -->
 <div class="modal-backdrop" id="tuningModalBackdrop">
   <div class="modal">
-    <h2 id="tuningModalTitle">Add New Tune</h2>
+    <h2 id="tuningModalTitle">Edit Tune</h2>
     <form id="tuningForm" onsubmit="saveTuningForm(event)">
-      <input type="hidden" id="editTuningId" value="">
+      <input type="hidden" id="editTuningId" value="t-imp-1798818782510-128">
       <div class="form-grid">
         <div class="form-group">
           <label>Year</label>
@@ -24815,7 +24982,7 @@ Season 5-4 Spring — 3-1-Seasonal Championship" onclick="event.stopPropagation(
             <input type="checkbox" id="fEmbedSeasonal" onchange="toggleEmbedSeasonalFields()">
             <span>Embed directly in Season Pick List</span>
           </label>
-          <div class="sync-subfields" id="fEmbedSeasonalFields">
+          <div class="sync-subfields hidden" id="fEmbedSeasonalFields">
             <div class="form-group">
               <label>Season *</label>
               <select id="fSeasonSelect" onchange="handleEmbedSeasonSelectChange()"><option value="Season 9-2 Autumn">Season 9-2 Autumn</option><option value="Season 9-1 Summer">Season 9-1 Summer</option><option value="Season 8-4 Spring">Season 8-4 Spring</option><option value="Season 8-3 Winter">Season 8-3 Winter</option><option value="Season 8-2 Autumn">Season 8-2 Autumn</option><option value="Season 8-1 Summer">Season 8-1 Summer</option><option value="Season 7-4 Spring">Season 7-4 Spring</option><option value="Season 7-3 Winter">Season 7-3 Winter</option><option value="Season 7-2 Autumn">Season 7-2 Autumn</option><option value="Season 7-1 Summer">Season 7-1 Summer</option><option value="Season 6-4 Spring">Season 6-4 Spring</option><option value="Season 6-3 Winter">Season 6-3 Winter</option><option value="Season 6-2 Autumn">Season 6-2 Autumn</option><option value="Season 6-1 Summer">Season 6-1 Summer</option><option value="Season 5-4 Spring">Season 5-4 Spring</option><option value="Season 5-3 Winter">Season 5-3 Winter</option><option value="Season 5-2 Autumn">Season 5-2 Autumn</option><option value="Season 5-1 Summer">Season 5-1 Summer</option><option value="Season 4-4 Spring">Season 4-4 Spring</option><option value="Season 4-3 Winter">Season 4-3 Winter</option><option value="Season 4-2 Autumn">Season 4-2 Autumn</option><option value="Season 4-1 Summer">Season 4-1 Summer</option><option value="Season 3-4 Spring">Season 3-4 Spring</option><option value="Season 3-3 Winter">Season 3-3 Winter</option><option value="Season 3-2 Autumn">Season 3-2 Autumn</option><option value="Season 3-1 Summer">Season 3-1 Summer</option><option value="Season 2-4 Spring">Season 2-4 Spring</option><option value="Season 2-3 Winter">Season 2-3 Winter</option><option value="Season 2-2 Autumn">Season 2-2 Autumn</option><option value="__NEW__">+ Create new season...</option></select>
@@ -25501,7 +25668,7 @@ Season 5-4 Spring — 3-1-Seasonal Championship" onclick="event.stopPropagation(
   </div>
 </div>
 
-<div class="toast" id="toast">Saved standalone HTML file with embedded database!</div>
+<div class="toast" id="toast">XLSX file exported!</div>
 <div class="ac-dropdown" id="globalAcDropdown" style="left: 1275.19px; top: 632.313px; width: 261.896px;">
         <div class="ac-item" data-ac-idx="0">
           <span>USA</span>
@@ -28451,6 +28618,40 @@ Season 5-4 Spring — 3-1-Seasonal Championship" onclick="event.stopPropagation(
       "favorite": false,
       "seasonUsed": true,
       "notes": "Awes0me Beau"
+    },
+    {
+      "id": "t-imp-1798818782510-128",
+      "category": "Modern Supercars",
+      "year": 2012,
+      "make": "Nissan",
+      "model": "GT-R Black Edition (R35)",
+      "piClass": "A",
+      "piValue": 700,
+      "sharecode": "920 171 689",
+      "sharecode2": "",
+      "discipline": "Road Race",
+      "tires": "",
+      "country": "Japan",
+      "favorite": false,
+      "seasonUsed": true,
+      "notes": "strong"
+    },
+    {
+      "id": "t-imp-1798818782510-130",
+      "category": "Track Toys",
+      "year": 2020,
+      "make": "Nissan",
+      "model": "GT-R NISMO (R35)",
+      "piClass": "A",
+      "piValue": 700,
+      "sharecode": "306 841 542",
+      "sharecode2": "",
+      "discipline": "Road Race",
+      "tires": "",
+      "country": "Japan",
+      "favorite": false,
+      "seasonUsed": false,
+      "notes": ""
     }
   ],
   "seasonalPicks": [
@@ -35929,6 +36130,76 @@ Season 5-4 Spring — 3-1-Seasonal Championship" onclick="event.stopPropagation(
       "piRaw": "A 700",
       "sharecode": "179 110 014",
       "tag": ""
+    },
+    {
+      "id": "sp-imp-1798818782517-2",
+      "season": "Season 9-1 Summer",
+      "event": "2-The Trial",
+      "restriction": "",
+      "year": 2012,
+      "make": "Nissan",
+      "model": "GT-R Black Edition (R35)",
+      "piClass": "A",
+      "piValue": 700,
+      "piRaw": "A 700",
+      "sharecode": "920 171 689",
+      "tag": "strong"
+    },
+    {
+      "id": "sp-imp-1798818782517-19",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "",
+      "year": 1984,
+      "make": "Honda",
+      "model": "City E II",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "154 803 384",
+      "tag": "meta"
+    },
+    {
+      "id": "sp-imp-1798818782517-20",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "GR86",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "120 911 831",
+      "tag": ""
+    },
+    {
+      "id": "sp-imp-1798818782517-21",
+      "season": "Season 8-4 Spring",
+      "event": "PR",
+      "restriction": "",
+      "year": 1991,
+      "make": "Toyota",
+      "model": "Sera",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "491 963 899",
+      "tag": ""
+    },
+    {
+      "id": "sp-imp-1798818782517-56",
+      "season": "Season 8-2 Autumn",
+      "event": "PR-Drift",
+      "restriction": "Subaru",
+      "year": "",
+      "make": "",
+      "model": "BRZ '22",
+      "piClass": "B",
+      "piValue": 600,
+      "piRaw": "B 600",
+      "sharecode": "no Tuning",
+      "tag": ""
     }
   ],
   "seasonOrder": [
@@ -35962,7 +36233,7 @@ Season 5-4 Spring — 3-1-Seasonal Championship" onclick="event.stopPropagation(
     "Season 2-3 Winter",
     "Season 2-2 Autumn"
   ],
-  "lastUpdated": 1798732923978,
+  "lastUpdated": 1798818935615,
   "customRestrictions": {
     "Total Muscle": [
       "Classic Muscle",
